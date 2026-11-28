@@ -14,6 +14,17 @@ vence.
 
 ---
 
+## Administração no site
+
+O perfil próprio (`/api/users/me/`, login e cadastro) inclui `is_staff` somente
+para leitura. `/api/management/users/` lista contas com busca `q`, filtro `role`
+e `restaurants_count`; `/api/management/restaurants/` lista restaurantes com
+busca `q` e filtro `owner`. Ambas usam a paginação padrão. Exclusão em
+`DELETE /api/management/users/<id>/` e `…/restaurants/<id>/` retorna 204.
+Todas exigem `is_staff=True` no servidor. A exclusão de uma conta pela gestão
+também arquiva seus restaurantes e campanhas. Detalhes de acesso, proteções e
+operação em [docs/conversation-admin.md](docs/conversation-admin.md).
+
 ## 1. Autenticação (JWT)
 
 Login por **email** (não tem username). Dois jeitos de carregar a sessão,

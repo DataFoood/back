@@ -56,7 +56,7 @@ class ChatRespondView(APIView):
             chat.save()
             keep = list(ChatConversation.objects.filter(user=request.user).values_list('pk', flat=True)[:KEEP])
             ChatConversation.objects.filter(user=request.user).exclude(pk__in=keep).delete()
-            if request.user.allow_info:
+            if request.user.allow_info and content.get('reply_source') != 'conversation' and content.get('recommendation_ids'):
                 from preferences.models import SearchHistory
                 SearchHistory.objects.create(user=request.user, query=query)
                 keep_searches = list(SearchHistory.objects.filter(user=request.user).values_list('pk', flat=True)[:50])

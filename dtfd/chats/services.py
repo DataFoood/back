@@ -117,7 +117,7 @@ def interpret(query, prior, catalog):
     city_request = re.search(r'\bem\s+([a-z ]+?)(?:\s+(?:com|para|que|e |ate|hoje)\b|[,.;!?]|$)', text)
     if city_request and not any(folded(city or '') in text for city in cities if city):
         candidate = city_request.group(1).strip()
-        if candidate and not candidate.startswith(('um ', 'uma ', 'familia', 'conta', 'casa', 'qualquer ', 'grupo', 'lugar', 'ambiente', 'torno ')):
+        if candidate and not candidate.startswith(('um ', 'uma ', 'familia', 'conta', 'casa', 'qualquer ', 'grupo', 'lugar', 'ambiente', 'torno ', 'duvida', 'mente')):
             filters['city'] = candidate.title()
             recognized = True
     return filters, recognized
@@ -174,11 +174,37 @@ def apply_filters(catalog, filters):
 
 
 def respond(user, query, messages, request):
-    catalog = public_catalog()
+    from .dialogue import social_reply, conversational_content, is_search_request, write_reply, clarification
     prior = previous_filters(messages)
+    social = social_reply(query, user)
+    if social:
+        return conversational_content(user, prior, social,
+            suggestions=[] if normalized_thanks(query) else ['Quero pizza', 'Quero café', 'Me surpreenda'])
+    catalog = public_catalog()
     filters, recognized = interpret(query, prior, catalog)
     if not recognized and not any(word in folded(query) for word in ('surpreend', 'surpreenda', 'gostos', 'outra', 'mais opcoes')):
         filters.update(model_filters(query, filters))
+    if not recognized and not is_search_request(query):
+        answer = clarification(query, bool(prior))
+        suggestions = (['Familiar', 'Ao ar livre', 'Me surpreenda']
+                       if prior or any(word in folded(query) for word in ('aniversario', 'comemorar'))
+                       else ['Quero pizza', 'Quero sushi', 'Quero café'])
+        content = conversational_content(user, filters, answer,
+            suggestions=suggestions)
+        if getattr(settings, 'CHAT_GENERATION_ENABLED', False):
+            from .recommendations import personal_context
+            previous_ids = []
+            for message in reversed(messages):
+                previous = message.get('content', {})
+                if isinstance(previous, dict) and isinstance(previous.get('recommendation_ids'), list) and previous['recommendation_ids']:
+                    previous_ids = [pk for pk in previous['recommendation_ids'] if type(pk) is int][:2]
+                    break
+            by_id = {r.pk: r for r in apply_filters(catalog, filters).filter(pk__in=previous_ids).prefetch_related(*CARD_PREFETCH)}
+            previous_restaurants = [by_id[pk] for pk in previous_ids if pk in by_id]
+            generated = write_reply(query, messages, filters, previous_restaurants, personal_context(user))
+            if generated:
+                content.update(answer=generated, reply_source='generated')
+        return content
     filtered = apply_filters(catalog, filters)
     total = filtered.count()
     candidates = list(filtered.prefetch_related(*CARD_PREFETCH).order_by('-average_rating', '-total_reviews', 'name')[:1000])
@@ -211,7 +237,7 @@ def respond(user, query, messages, request):
         previous_preview = set()
         for message in reversed(messages):
             content = message.get('content', {})
-            if isinstance(content, dict) and isinstance(content.get('recommendation_ids'), list):
+            if isinstance(content, dict) and isinstance(content.get('recommendation_ids'), list) and content['recommendation_ids']:
                 previous_ids = {pk for pk in content['recommendation_ids'] if type(pk) is int}
                 rows = content.get('results', [])
                 previous_preview = {row['restaurant']['id'] for row in rows if isinstance(row, dict) and isinstance(row.get('restaurant'), dict) and type(row['restaurant'].get('id')) is int} if isinstance(rows, list) else set()
@@ -236,27 +262,32 @@ def respond(user, query, messages, request):
         labels.append(f"com prato cadastrado até R$ {filters['budget']}")
     context = ', '.join(labels)
     if selected:
-        names = ', '.join(restaurant.name for restaurant in selected[:3])
-        intro = 'Vamos sair do óbvio' if surprise else 'Já temos um bom ponto de partida'
-        answer = f"{intro}: encontrei {total} {'lugar' if total == 1 else 'lugares'}" + (f' {context}' if context else ' no catálogo') + f'. Que tal conhecer {names}?'
+        answer = f'Que tal {selected[0].name} desta vez?' if surprise else f'Eu começaria por {selected[0].name}.'
+        if surprise:
+            answer += ' Dê uma olhada nessa opção e me conte o que achou.'
+        elif not filters.get('ambient'):
+            answer += ' Você prefere um ambiente familiar ou ao ar livre?'
+        elif not (filters.get('price_range') or filters.get('budget')):
+            answer += ' Tem um valor por pessoa que você quer priorizar?'
+        else:
+            answer += ' O que achou? Posso variar as opções mantendo o seu pedido.'
         if surprise and prior:
             answer += ' Mantive o que você pediu antes e variei as opções disponíveis.'
         if not filters.get('city'):
             cities = list(dict.fromkeys(address.city for r in selected for address in r.addresses.all() if address.city))[:3]
             if cities:
                 answer += ' A cobertura atual inclui ' + ', '.join(cities) + '.'
-        if not recognized and not surprise:
-            answer += ' Você pode me dizer um prato, um orçamento por pessoa ou o clima do encontro para afinar a escolha.'
     else:
         answer = 'Ainda não encontrei restaurantes' + (f' {context}' if context else ' no catálogo disponível') + '. Não vou sugerir um lugar que não cumpra esse pedido.'
         answer += ' Podemos trocar um filtro ou consultar outra cidade com cobertura. Informações não cadastradas, como preços e restrições alimentares, precisam ser confirmadas com o restaurante.'
+    reply_source = 'fallback'
     if selected and getattr(settings, 'CHAT_GENERATION_ENABLED', False):
-        from .recommendations import compose_reply, personal_context, taxonomy_choices
-        writing_filters = {key: value for key, value in filters.items() if key in ('city', 'text', 'cuisine', 'ambient', 'price_range', 'delivery')}
-        generated = compose_reply(query, messages, writing_filters, taxonomy_choices(), personal_context(user), [r.pk for r in selected])
+        from .recommendations import personal_context
+        generated = write_reply(query, messages, filters, selected, personal_context(user), require_choice=surprise)
         # O texto é opcional; a seleção, os filtros e a contagem vêm do banco.
-        if generated and any(folded(r.name) in folded(generated) for r in selected[:3]):
-            answer = generated + f' Encontrei {total} opções' + (f' {context}.' if context else ' no catálogo.')
+        if generated:
+            answer = generated
+            reply_source = 'generated'
             if surprise and prior:
                 answer += ' Mantive os filtros anteriores ao variar as opções.'
     favorites = set(user.favorites.filter(restaurant_id__in=[r.pk for r in selected]).values_list('restaurant_id', flat=True))
@@ -265,6 +296,11 @@ def respond(user, query, messages, request):
         'kind': 'results', 'answer': answer, 'filters': filters, 'results': [{'restaurant': card, 'score': 0, 'match': None} for card in previews],
         'recommendation_ids': [r.pk for r in selected], 'count': len(selected), 'total_count': total, 'limited': total > 50,
         'plan': 'premium' if user.level >= 2 else 'free', 'personalized': personalized,
+        'reply_source': reply_source,
         'personalization_note': 'Seus gostos ajudaram a ordenar as opções. Os filtros desta conversa foram preservados.' if personalized else '',
         'suggestions': ['Me surpreenda', 'Quero algo mais barato', 'Quero delivery'] if selected else ['Limpar filtros', 'Quero pizza', 'Quero café'],
     }
+
+
+def normalized_thanks(query):
+    return bool(re.search(r'\b(?:obrigad[oa]|valeu|brigad[oa])\b', folded(query)))
