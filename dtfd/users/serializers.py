@@ -103,8 +103,8 @@ class UserDetailSerializer(serializers.ModelSerializer):
         model = User
         fields = ["id", "name", "email", "cpf", "phone", "birthday", "gender",
                   "avatar_url", "banner_url", "role", "level", "allow_info",
-                  "is_active", "created_at", "choice_mode"]
-        read_only_fields = ["id", "role", "level", "is_active", "created_at"]
+                  "is_active", "created_at", "choice_mode", "is_staff"]
+        read_only_fields = ["id", "role", "level", "is_active", "created_at", "is_staff"]
 
 
 class UserPublicSerializer(serializers.ModelSerializer):

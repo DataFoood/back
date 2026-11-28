@@ -2,6 +2,13 @@
 
 Registro cronológico (append-only). Mais recente no topo.
 
+## 2026-11-28 — conversa sem busca automática e administração no site
+- Saudação não seleciona o catálogo. Esclarecimentos usam o contexto da conversa
+  sem abrir nova seleção, e o redator pode perguntar sem citar um restaurante.
+- Gestão paginada de usuários/restaurantes protegida por `is_staff`, com busca,
+  vínculo com dono e exclusões transacionais. Encerrar conta pela gestão também
+  arquiva os restaurantes do dono e suas campanhas. Ver [[conversation-admin]].
+
 ## 2026-11-28 — catálogo real, conversa e integridade das avaliações
 - Rotas de turnos/recomendações/cupom alinhadas ao front; seleção ancorada no
   catálogo, filtros persistidos, surpresa contextual e personalização consentida.

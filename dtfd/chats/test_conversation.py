@@ -178,8 +178,89 @@ class ConversationTest(APITestCase):
         remote.assert_called_once()
 
     @override_settings(CHAT_GENERATION_ENABLED=True)
-    @patch('chats.recommendations.compose_reply', return_value='Conheça um lugar totalmente inventado.')
+    @patch('chats.dialogue.complete_chat', return_value='Conheça um lugar totalmente inventado.')
     def test_unknown_restaurant_in_generated_text_uses_fallback(self, writer):
         content = self.turn('Quero pizza')['messages'][-1]['content']
         self.assertNotIn('inventado', content['answer'])
         self.assertEqual(5, content['count'])
+
+    @override_settings(CHAT_GENERATION_ENABLED=True)
+    @patch('chats.dialogue.complete_chat')
+    @patch('chats.services.public_catalog')
+    def test_exact_reported_greeting_does_not_search_or_generate(self, catalog, model):
+        self.user.level, self.user.allow_info = 2, True
+        self.user.save()
+        content = self.turn('Boa tarde! Tudo bem?')['messages'][-1]['content']
+        self.assertIn('Boa tarde!', content['answer'])
+        self.assertEqual([], content['results'])
+        self.assertEqual([], content['recommendation_ids'])
+        self.assertEqual(0, content['count'])
+        self.assertEqual(0, content['total_count'])
+        self.assertFalse(content['personalized'])
+        self.assertEqual('conversation', content['reply_source'])
+        catalog.assert_not_called()
+        model.assert_not_called()
+        self.assertFalse(SearchHistory.objects.filter(user=self.user).exists())
+
+    def test_greeting_does_not_discard_filters_or_previous_selection(self):
+        chat = self.turn('Quero pizza em Marília')
+        chat = self.turn('Obrigado!', chat['id'])
+        thanks = chat['messages'][-1]['content']
+        self.assertEqual(0, thanks['count'])
+        self.assertEqual('Marília', thanks['filters']['city'])
+        chat = self.turn('Me surpreenda', chat['id'])
+        self.assertNotEqual(self.places[0].pk, chat['messages'][-1]['content']['results'][0]['restaurant']['id'])
+        self.assertEqual(self.pizza.pk, chat['messages'][-1]['content']['filters']['cuisine'])
+
+    def test_greeting_with_request_is_a_search(self):
+        content = self.turn('Boa tarde! Quero pizza em Marília')['messages'][-1]['content']
+        self.assertEqual(5, content['count'])
+
+    def test_ambiguous_message_asks_instead_of_dumping_catalog(self):
+        content = self.turn('Estou em dúvida')['messages'][-1]['content']
+        self.assertEqual(0, content['count'])
+        self.assertTrue(content['answer'].endswith('?'))
+
+    @override_settings(CHAT_GENERATION_ENABLED=True)
+    @patch('chats.dialogue.complete_chat', return_value='Você prefere experimentar algo novo ou ficar com um sabor conhecido?')
+    def test_model_can_clarify_without_naming_a_restaurant(self, model):
+        chat = self.turn('Quero pizza em Marília')
+        self.assertEqual(model.return_value, chat['messages'][-1]['content']['answer'])
+        self.assertEqual('generated', chat['messages'][-1]['content']['reply_source'])
+        model.return_value = 'O ambiente faz diferença nessa escolha. Você quer um lugar tranquilo para conversar?'
+        chat = self.turn('Estou em dúvida', chat['id'])
+        content = chat['messages'][-1]['content']
+        self.assertEqual(model.return_value, content['answer'])
+        self.assertEqual(0, content['count'])
+        context = model.call_args.args[0]
+        self.assertIn('assistant', [message['role'] for message in context])
+        self.assertEqual('Estou em dúvida', context[-1]['content'])
+        self.assertNotIn(self.user.email, str(context))
+
+    @override_settings(CHAT_GENERATION_ENABLED=True)
+    @patch('chats.dialogue.complete_chat', return_value='Estou em dúvida, o que você acha?')
+    def test_echo_is_rejected(self, model):
+        content = self.turn('Estou em dúvida, o que você acha?')['messages'][-1]['content']
+        self.assertNotEqual(model.return_value, content['answer'])
+        self.assertEqual(0, content['count'])
+
+    @override_settings(CHAT_GENERATION_ENABLED=True)
+    @patch('chats.dialogue.complete_chat', return_value='Você prefere pizza ou sushi?')
+    def test_occasion_is_acknowledged_without_new_catalog_dump(self, model):
+        content = self.turn('Vou comemorar aniversário da minha mãe')['messages'][-1]['content']
+        self.assertIn('comemoração', content['answer'])
+        self.assertEqual(0, content['count'])
+
+    @override_settings(CHAT_GENERATION_ENABLED=True)
+    @patch('chats.dialogue.complete_chat', return_value='Qual cidade você procura?')
+    def test_model_does_not_ask_for_known_city(self, model):
+        content = self.turn('Quero pizza em Marília')['messages'][-1]['content']
+        self.assertEqual('fallback', content['reply_source'])
+        self.assertNotIn('Qual cidade', content['answer'])
+
+    @override_settings(CHAT_GENERATION_ENABLED=True)
+    @patch('chats.dialogue.complete_chat', return_value='O que você está com vontade de comer hoje?')
+    def test_model_does_not_ask_for_known_cuisine(self, model):
+        content = self.turn('Quero pizza em Marília')['messages'][-1]['content']
+        self.assertEqual('fallback', content['reply_source'])
+        self.assertNotEqual(model.return_value, content['answer'])
