@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "source_id": "tori-marilia",
+      "source_url": "https://deliveryapp.neemo.com.br/contato/8830",
+      "menu_url": "https://toridelivery.com.br/torisushimarilia",
+      "website": "https://toridelivery.com.br/torisushimarilia",
+      "name": "Tori Sushi Delivery - Marília",
+      "description": "Cardápio de culinária japonesa com temakis, combinados, pokes, sushis, sashimis e pratos quentes. Há pedidos online e opção de retirada.",
+      "address_raw": "Av. Rio Branco, 38 - Centro, Marília - SP, 17500-090",
+      "phone": "1434137700",
+      "email": "marilia@toridelivery.com.br",
+      "cnpj": "39406551000195",
+      "image_url": "https://cdn.neemo.com.br/uploads/item/photo/2090440/PHOTO-2023-09-05-21-23-46.webp",
+      "attribution": "Foto de produto publicada no cardápio oficial Tori Sushi Delivery - Marília (Neemo)",
+      "opening_hours": "Horários publicados na página de contato: domingo e terça a sábado, 18:30 às 23:30; segunda, 09:30 às 23:00. Confirme o atendimento com o estabelecimento.",
+      "service_notes": "Cardápio oficial oferece pedidos online e retirada. Foto de produto do cardápio, não da fachada.",
+      "items": [
+        {"name": "Poke Vegetariano", "description": "Shimeji, sunomono, couve crispy, nori, edamame e arroz shari.", "price": "41.90"},
+        {"name": "Poke de salmão crispy", "description": "Salmão empanado, sunomono, cream cheese, cebola crispy e arroz shari.", "price": "47.90"},
+        {"name": "Poke de salmão", "description": "Salmão, edamame, nori, sunomono, couve e arroz shari.", "price": "45.90"}
+      ]
+    }
+  ]
+}

@@ -44,7 +44,8 @@ class Command(BaseCommand):
                 with transaction.atomic():
                     # O dono pode ter assumido o cadastro durante o request.
                     locked = Restaurant.objects.select_for_update().get(pk=restaurant.pk)
-                    if locked.owner_id is not None:
+                    from restaurants.catalog.revisions import manually_reviewed
+                    if locked.owner_id is not None or manually_reviewed(locked):
                         continue
                     attribution = f'Site do estabelecimento: {urlparse(page).hostname}'
                     RestaurantSource.objects.update_or_create(provider='website', external_id=str(restaurant.pk) + ':' + hashlib.sha256(page.encode()).hexdigest()[:32],

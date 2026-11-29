@@ -2,6 +2,14 @@
 
 Registro cronológico (append-only). Mais recente no topo.
 
+## 2026-11-29 — dados públicos, fotos revisadas e edição administrativa
+- Reconsulta dos 152 cadastros turísticos: descrições, sites/redes, cardápios,
+  horários completos, serviços e contatos/unidades adicionais.
+- Associações revisadas de Daruma, Punta Cana e Tori Sushi; três pratos com
+  preços publicados pelo Tori. Créditos preservados e nenhuma fusão por nome.
+- Auditoria de cobertura por restaurante e proteção de revisões administrativas
+  nas cargas seguintes. Ver [[restaurant-photos]] e `catalog/README.md`.
+
 ## 2026-11-28 — conversa sem busca automática e administração no site
 - Saudação não seleciona o catálogo. Esclarecimentos usam o contexto da conversa
   sem abrir nova seleção, e o redator pode perguntar sem citar um restaurante.

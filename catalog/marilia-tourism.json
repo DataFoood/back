@@ -1,7 +1,7 @@
 {
   "provider": "marilia_tourism",
   "source_url": "https://turismo.marilia.sp.gov.br/-onde-comer-e-beber/",
-  "fetched_at": "2026-11-28T17:55:59.176945+00:00",
+  "fetched_at": "2026-11-29T04:13:09.985537+00:00",
   "attribution": "Diretório de Turismo da Prefeitura de Marília",
   "license": "",
   "records": [
@@ -18,7 +18,17 @@
       "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
       "links": [
         "https://churrascariapalhana.com.br/"
-      ]
+      ],
+      "opening_hours": "Segunda à Sábado: 11:00–14:45 e 19:00–22:45 Domingos: 11:00–15:00",
+      "description": "Com ambiente agradável e climatizado, contando com estacionamento coberto, a Churrascaria Palhana oferece o tradicional churrasco Brasileiro, conta com as opções de Buffet por quilo de Segunda à Sexta Feira no almoço e Rodízio completo no almoço de Segunda a Domingo e no jantar de Segunda à Sábado.",
+      "website": "https://churrascariapalhana.com.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434341900"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/churrascaria-kieza/526",
@@ -34,7 +44,16 @@
       "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
       "links": [
         "https://m.facebook.com/kiezachurrascaria/about/?ref=page_internal"
-      ]
+      ],
+      "description": "A churrascaria oferece sistema de rodízio, com Buffet completo de saladas e guarnições, em ambiente informal.",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434222690"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/baby-buffalo-churrascaria/527",
@@ -50,7 +69,16 @@
       "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
       "links": [
         "https://babybuffalo.com.br/wp-content/uploads/2024/02/cardapio-baby-buffalo-2024.pdf"
-      ]
+      ],
+      "description": "Restaurante familiar e descontraído do churrasco clássico com acompanhamentos à lá carte, vinhos e cervejas.",
+      "website": "https://babybuffalo.com.br/wp-content/uploads/2024/02/cardapio-baby-buffalo-2024.pdf",
+      "menu_url": "https://babybuffalo.com.br/wp-content/uploads/2024/02/cardapio-baby-buffalo-2024.pdf",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434339998"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/churrascaria-itapuazinho/528",
@@ -66,7 +94,17 @@
       "service_notes": "Opções de serviço: Refeição no local. Para viagem e Delivery.",
       "links": [
         "https://www.facebook.com/Itapuazinho/?locale=pt_BR"
-      ]
+      ],
+      "description": "O restaurante e churrascaria Itapuãzinho oferece um rodízio com 16 tipos de carnes, Buffet variado e pratos executivos com travessa de carnes.",
+      "website": "https://www.facebook.com/Itapuazinho/?locale=pt_BR",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434253685",
+        "14982321266"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/churracaria-nabrasa/529",
@@ -79,10 +117,19 @@
       "address_raw": "Rua. XV de Novembro, 1013 - Alto Cafezal, Marília - SP, 17504-000 – (14) 3433-4041.",
       "phone": "1434334041",
       "opening_hours": "Segunda a sábado das 11:00h às 15:00h Domingos das 11:00h às 15:00h.",
-      "service_notes": "Opções de serviço: Refeição no local · Para viagem. E Compra:",
+      "service_notes": "Opções de serviço: Refeição no local · Para viagem. E Compra: ifood.com.br",
       "links": [
         "https://www.ifood.com.br/delivery/marilia-sp/nabrasa-restaurante-e-churrascaria-alto-cafezal/24649301-c773-436d-98a8-449204e14721?utm_medium=ReserveGoogle"
-      ]
+      ],
+      "description": "A churrascaria oferece sistema de rodízio, com Buffet completo de saladas, bem no centro da cidade com o sabor autêntico do churrasco gaúcho.",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434334041"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/churrascaria-maninhos-grill/530",
@@ -96,7 +143,16 @@
       "phone": "1432210153",
       "opening_hours": "Segunda a sábado das 10:30h às 15:00h Domingos das 10:30h às 15:00h.",
       "service_notes": "Opções de serviço: Refeição no local · Para viagem. E entregas.",
-      "links": []
+      "links": [],
+      "description": "Churrascaria com variedade de carnes em rodízio e Buffet com saladas, pratos frios e quentes, em clima casual.",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1432210153"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/churrascaria-estancia-grill/531",
@@ -112,7 +168,16 @@
       "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
       "links": [
         "https://www.instagram.com/estanciagrillmarilia_/"
-      ]
+      ],
+      "description": "Churrascaria com opções por quilo, e variadas opções de Buffet de pratos quentes e frios (saladas).",
+      "website": "https://www.instagram.com/estanciagrillmarilia_/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434139447"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/churrascaria-barriga-verde/532",
@@ -127,8 +192,18 @@
       "opening_hours": "Segunda a sábado das 10:30h às 14:45h Domingos das 10:30h às 14:45h.",
       "service_notes": "Opções de serviço: Refeição no local. Para viagem.",
       "links": [
-        "https://www.facebook.com/pages/Restaurante%20Barriga%20Verde/1424997454379844/"
-      ]
+        "https://www.facebook.com/pages/Restaurante%20Barriga%20Verde/1424997454379844/",
+        "https://www.facebook.com/pages/Restaurante%20Barriga%20Verde/1424997454379844/#"
+      ],
+      "description": "Restaurante e churrascaria com várias opções de carnes, um Buffet completo de pratos quentes e frios com o sabor do churrasco catarinense.",
+      "website": "https://www.facebook.com/pages/Restaurante%20Barriga%20Verde/1424997454379844/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434546001"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/alvorada-grill/533",
@@ -140,12 +215,21 @@
       ],
       "address_raw": "",
       "phone": "1434176506",
-      "opening_hours": "Segunda a sexta das 06:00h às 22:00h – Almoço das 11:00 as 14:45 Sábado das 06:00h às 17:00h – Almoço das 11:00 as 14:45",
-      "service_notes": "Opções de serviço: Refeição no local · Para viagem. E Compra:",
+      "opening_hours": "Segunda a sexta das 06:00h às 22:00h – Almoço das 11:00 as 14:45 Sábado das 06:00h às 17:00h – Almoço das 11:00 as 14:45 Domingos das 08:00h às 17:00h - Almoço das 11:00 as 14:45",
+      "service_notes": "Opções de serviço: Refeição no local · Para viagem. E Compra: ifood.com.br",
       "links": [
         "https://www.ifood.com.br/delivery/marilia-sp/nabrasa-restaurante-e-churrascaria-alto-cafezal/24649301-c773-436d-98a8-449204e14721?utm_medium=ReserveGoogle",
         "https://www.instagram.com/alvoradagrill/"
-      ]
+      ],
+      "description": "A Alvorada Grill conta com o melhor churrasco e tradição gaúcha, oferecendo um Buffet completo para seus clientes.",
+      "website": "https://www.instagram.com/alvoradagrill/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434176506"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/churrascaria-melancia/534",
@@ -161,7 +245,16 @@
       "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
       "links": [
         "https://www.facebook.com/churrascariamelancia"
-      ]
+      ],
+      "description": "Churrascaria com vários tipos de carnes e comida caseira, um Buffet com opções de saladas e pratos quentes e frios, tem opções de lanches e porções.",
+      "website": "https://www.facebook.com/churrascariamelancia",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434512919"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/churrascaria-do-gaucho/535",
@@ -177,7 +270,17 @@
       "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
       "links": [
         "https://www.instagram.com/churrascariadogauchomarilia/"
-      ]
+      ],
+      "description": "Churrascaria do Gaúcho oferece para seus clientes um almoço e jantar com pratos típicos de várias regiões do Brasil, em salão com traços tradicionais.",
+      "website": "https://www.instagram.com/churrascariadogauchomarilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998141631",
+        "1434135362"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/churrascaria-do-sul/536",
@@ -193,7 +296,16 @@
       "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
       "links": [
         "https://www.facebook.com/p/Restaurante-do-Sul-100055389163540/"
-      ]
+      ],
+      "description": "O restaurante e churrascaria Do Sul oferecem todos os dias para seus clientes, um almoço tradicional gaúcho com várias opções de carnes e pratos quentes.",
+      "website": "https://www.facebook.com/p/Restaurante-do-Sul-100055389163540/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434543134"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/file-do-boi-restaurante-e-churrascaria/537",
@@ -209,7 +321,16 @@
       "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
       "links": [
         "https://www.facebook.com/p/Churrascaria-Fil%C3%A9-do-Boi-61552643394263/?locale=pt_BR"
-      ]
+      ],
+      "description": "Churrascaria com carnes variadas na brasa, porções para Happy Hour e um Buffet completo à vontade para seus clientes.",
+      "website": "https://www.facebook.com/p/Churrascaria-Fil%C3%A9-do-Boi-61552643394263/?locale=pt_BR",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1432213033"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/sabor--arte-restaurante-e-pizzaria/722",
@@ -226,7 +347,16 @@
       "links": [
         "https://www.facebook.com/SaboreArteRestauranteMarilia/?locale=pt_BR",
         "https://www.instagram.com/saborearterestaurante_/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.facebook.com/SaboreArteRestauranteMarilia/?locale=pt_BR",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433674776"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/le-marche-bistro-e-emporio-gourmet/565",
@@ -238,9 +368,20 @@
       ],
       "address_raw": "Rua Álvares Cabral, 190 – Centro – Marília SP – (14) 3113 5213",
       "phone": "1431135213",
-      "opening_hours": "Terça a sábado das 19:30 às 23:00h, aos domingos das 12:00 às 14:30h. www.lemarchebistro.com.br",
-      "service_notes": "Opções de serviço:",
-      "links": []
+      "opening_hours": "Terça a sábado das 19:30 às 23:00h, aos domingos das 12:00 às 14:30h.",
+      "service_notes": "Opções de serviço: Refeição no local · Retirada na porta.",
+      "links": [
+        "https://www.lemarchebistro.com.br"
+      ],
+      "description": "Cardápio de massas, carnes e frutos do mar, vinhos e sobremesas, em espaço elegante com clima sossegado.",
+      "website": "https://www.lemarchebistro.com.br",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1431135213"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/osteria-casa-toscana/567",
@@ -252,9 +393,21 @@
       ],
       "address_raw": "Rua Álvares Cabral, 263 – Centro – Marília SP – (14) 3413-5850 (14) 99839-0045",
       "phone": "1434135850",
-      "opening_hours": "Terça a sexta das 11:30 às 14:30 das 19:00h às 23:00h Sábado das 12:00 às 15:00 das 19:00 às 23:00",
-      "service_notes": "Opções de serviço:",
-      "links": []
+      "opening_hours": "Terça a sexta das 11:30 às 14:30 das 19:00h às 23:00h Sábado das 12:00 às 15:00 das 19:00 às 23:00 Domingos das 12:00 às 15:00h.",
+      "service_notes": "Opções de serviço: Refeição no local · Retirada na porta.",
+      "links": [
+        "https://www.instagram.com/casatoscana"
+      ],
+      "description": "A Osteria Casa Toscana é um restaurante italiano com pratos típicos da região da Toscana.",
+      "website": "https://www.instagram.com/casatoscana",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434135850",
+        "14998390045"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/rotisserie-dona-elisa/568",
@@ -267,8 +420,19 @@
       "address_raw": "R. dos Bancários, 143 - Jardim Maria Izabel, Marília - SP, 17516-032 - 14 3433-8322",
       "phone": "1434338322",
       "opening_hours": "Segunda a Sábado das 09:00 às 18:30 Domingo das 09:00 às 14:00",
-      "service_notes": "Opções de serviço:",
-      "links": []
+      "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
+      "links": [
+        "https://app.cardapioweb.com/rotisserie_dona_elisa_de_marilia"
+      ],
+      "description": "Todos os dias, é preparado um cardápio diferenciado e saudável, que entrega o melhor da comida caseira. Para os sazonais mais importantes do ano, como o Natal e o Ano Novo, são preparadas ceias especiais sob encomenda.",
+      "website": "https://app.cardapioweb.com/rotisserie_dona_elisa_de_marilia",
+      "menu_url": "https://app.cardapioweb.com/rotisserie_dona_elisa_de_marilia",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434338322"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/cantina-mamma-mia/575",
@@ -280,9 +444,18 @@
       ],
       "address_raw": "Rua. José Amador Léon, 51 - Santa Olivia, Marília - SP, 17502-070",
       "phone": "",
-      "opening_hours": "De Segunda à sábado das 11:00h às 14:30h e das 18:00h às 23:00h e aos domingos das 11:00h às 14:30h. www.cantinamammamia.com.br",
-      "service_notes": "Opções de serviço:",
-      "links": []
+      "opening_hours": "De Segunda à sábado das 11:00h às 14:30h e das 18:00h às 23:00h e aos domingos das 11:00h às 14:30h.",
+      "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
+      "links": [
+        "https://www.cantinamammamia.com.br"
+      ],
+      "description": "Massas e molhos artesanais, além de filés italianos e vinhos.",
+      "website": "https://www.cantinamammamia.com.br",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/restaurante-do-italiano/522",
@@ -294,10 +467,21 @@
       ],
       "address_raw": "Av. Santo Antônio n°260 - Boa Vista, Marília - SP. (14) 2030-0996 (14) 99606-9621",
       "phone": "1420300996",
-      "service_notes": "Opções de serviço:",
+      "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
       "links": [
         "https://www.instagram.com/restaurantedoitaliano/"
-      ]
+      ],
+      "opening_hours": "Terça à Sábado das 19:00 às 23:00 e Domingos das 12:00 às 15:00",
+      "description": "Gastronomia Italiana à lá carte, ambiente aconchegante e climatizado.",
+      "website": "https://www.instagram.com/restaurantedoitaliano/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1420300996",
+        "14996069621"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/al-mirante/538",
@@ -309,10 +493,20 @@
       ],
       "address_raw": "Av. Carlos Artêncio, 680 - Fragata, Marília - SP. (14) 99646-1827",
       "phone": "14996461827",
-      "service_notes": "Opções de serviço:",
+      "service_notes": "Opções de serviço: Refeição no local e Entrega",
       "links": [
         "https://www.instagram.com/almirante.marilia/"
-      ]
+      ],
+      "opening_hours": "Segunda, Quarta, Quinta, Sexta e Sábado das 11:00 às 22:00 Domingo das 11:00 às 17:00",
+      "description": "Restaurante contemporâneo com cardápio mar e terra: frutos do mar e carnes além de entradas e lanches. Possui espaço kids, ar condicionado, música ambiente e estacionamento privativo.",
+      "website": "https://www.instagram.com/almirante.marilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996461827"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/don-mantelli/539",
@@ -324,10 +518,21 @@
       ],
       "address_raw": "",
       "phone": "1433040007",
-      "service_notes": "Opções de serviço:",
+      "service_notes": "Opções de serviço: Refeição no local",
       "links": [
         "https://www.instagram.com/donmantelli/"
-      ]
+      ],
+      "opening_hours": "Segunda à Sábado, das 10:00 às 15:00 ➋ Av. das Esmeraldas, 701 - loja 86 - Esmeraldas, Marília - SP Telefone: (14) 3301-2588 Horário de funcionamento: Segunda à Domingo, das 10:30 às 22:00",
+      "description": "Gastronomia por quilo, com ampla variedade de pratos e churrasco completo todos os dias.",
+      "website": "https://www.instagram.com/donmantelli/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433040007",
+        "1433012588"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/o-forno-restaurante/540",
@@ -340,8 +545,17 @@
       "address_raw": "Rua Álvares Cabral, 191 – Centro – Marília SP – (14) 3433 0001",
       "phone": "1434330001",
       "opening_hours": "Todos os dias das 07:00h às 13:00h e das 18:00h às 23:00h.",
-      "service_notes": "Opções de serviço:",
-      "links": []
+      "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
+      "links": [],
+      "description": "Self-service de opções caseiras com circulação de espetos de carnes variadas em espaço informal com sacada.",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434330001"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/fire-garden/545",
@@ -353,10 +567,20 @@
       ],
       "address_raw": "Av. Brg. Eduardo Gomes, 369 - Jardim Maria Izabel, Marília - SP. (14) 99132-6985",
       "phone": "14991326985",
-      "service_notes": "Opções de serviço:",
+      "service_notes": "Opções de serviço: Refeição no local e Entrega",
       "links": [
         "https://www.instagram.com/firegardenoficial/"
-      ]
+      ],
+      "opening_hours": "Segunda à Quinta das 11:30 às 15:00 e das 18:00 às 23:00 Sexta-Feira das 11:30 às 15:00 e das 18:00 às 00:00 Sábado das 11:30 às 00:00 Domingo das 11:30 às 22:30",
+      "description": "Restaurante estilo \"Steak House\", servindo uma grande variedade de cortes de carne assados e defumados, com mesas internas e externas.",
+      "website": "https://www.instagram.com/firegardenoficial/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14991326985"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/casa-seixas/546",
@@ -368,10 +592,20 @@
       ],
       "address_raw": "Av. Santo Antônio 28 - Boa Vista, Marília - (14) 99719-8844",
       "phone": "14997198844",
-      "service_notes": "Opções de serviço:",
+      "service_notes": "Opções de serviço: Refeição no local e retirada no local.",
       "links": [
         "https://www.instagram.com/casa.seixas/"
-      ]
+      ],
+      "opening_hours": "Segunda à Quinta das 11:00 às 17:00 Sexta e Sábado das 11:00 às 15:00 e 19:00 às 00:00",
+      "description": "Gastronomia \"Comfort\", almoço e café da tarde à la carte de Segunda à Quinta, às Sextas e Sábados aberto para almoço e jantar. Mesas internas e externas.",
+      "website": "https://www.instagram.com/casa.seixas/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997198844"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/stadium-lanches/723",
@@ -388,7 +622,17 @@
       "links": [
         "https://www.instagram.com/stadium.lanches/",
         "https://www.facebook.com/stadiumlanchonete/"
-      ]
+      ],
+      "description": "Oferece serviços de: Refeição no local, retirada na porta e entrega sem contato.",
+      "website": "https://www.instagram.com/stadium.lanches/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433672568",
+        "14997071050"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/gauchos-burguer/621",
@@ -402,7 +646,16 @@
       "phone": "14996317759",
       "opening_hours": "De segunda a domingo 8:00 às 00:00.",
       "service_notes": "",
-      "links": []
+      "links": [],
+      "description": "Todos os Burgers são preparados com muita qualidade e produtos frescos!",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996317759"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/vikings-burguer/622",
@@ -418,7 +671,16 @@
       "service_notes": "",
       "links": [
         "https://www.instagram.com/vikingsburguercafe/"
-      ]
+      ],
+      "description": "Hamburgueria artesanal, entregando saberes dignos de guerreiros, entregue no conforto do seu lar.",
+      "website": "https://www.instagram.com/vikingsburguercafe/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14991472707"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/old-skull-rustic-burguer/623",
@@ -435,7 +697,16 @@
       "links": [
         "https://pedido.anota.ai/loja/oldskullrusticburguer-1?f=ms",
         "https://www.instagram.com/oldskullrusticburguer/"
-      ]
+      ],
+      "description": "Uma hambúrgueria com variedades em seu cardápio, Lanches, Porções, Sucos e Refrigerantes.",
+      "website": "https://pedido.anota.ai/loja/oldskullrusticburguer-1?f=ms",
+      "menu_url": "https://pedido.anota.ai/loja/oldskullrusticburguer-1?f=ms",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14991441886"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/heaven-burguer/624",
@@ -453,7 +724,16 @@
         "https://heavenburguer.menudino.com/",
         "https://www.instagram.com/heaven.burguer/",
         "https://www.facebook.com/Heaven.barbecue/"
-      ]
+      ],
+      "description": "Heaven Burguer uma hambúrgueria diferenciada com produtos defumados com lenha frutífera.",
+      "website": "https://heavenburguer.menudino.com/",
+      "menu_url": "https://heavenburguer.menudino.com/",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997866914"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/xullys-food--burguer/625",
@@ -467,7 +747,16 @@
       "phone": "14997989553",
       "opening_hours": "De segunda a sábado das 8:00 às 18:00",
       "service_notes": "",
-      "links": []
+      "links": [],
+      "description": "O Xully’s Food & Burger oferece uma mistura de delícias de fast-food com foco em hambúrgueres no estilo gourmet, preparados com ingredientes de qualidade.",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997989553"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/guimas-burguer/626",
@@ -483,7 +772,16 @@
       "service_notes": "",
       "links": [
         "https://www.facebook.com/guimasburguers/?locale=pt_BR"
-      ]
+      ],
+      "description": "No Guima’s, cada burger é uma obra de arte feita para encantar você primeiro pela aparência e depois conquistar no sabor.",
+      "website": "https://www.facebook.com/guimasburguers/?locale=pt_BR",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997968880"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/sabores-do-mundo-hamburgueria/627",
@@ -500,7 +798,16 @@
       "links": [
         "https://instadelivery.com.br/saboresdomundohamburgueria",
         "https://menu.ifood.com.br/c911d6df-d219-4083-b00e-a3e8c1a70a8b"
-      ]
+      ],
+      "description": "Hambúrgueria com ótimo atendimento e ampla variedade de entradas, lanches e porções, trazendo de primeira mão o que acontece no MUNDO no ramo de burgueres!",
+      "website": "https://instadelivery.com.br/saboresdomundohamburgueria",
+      "menu_url": "https://instadelivery.com.br/saboresdomundohamburgueria",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14991638748"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/burguer-do-casquinha/628",
@@ -517,7 +824,16 @@
       "links": [
         "https://www.instagram.com/burguerdocasquinha/",
         "https://burgerdocasquinha.bypedi.com.br/@google"
-      ]
+      ],
+      "description": "O Burguer do Casquinha oferece uma variedade de lanches, incluindo hambúrgueres artesanais, cachorros-quentes e porções, além de sobremesas como a casquinha com Nutella.",
+      "website": "https://www.instagram.com/burguerdocasquinha/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998084481"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/madero--jeronimo-burger-marilia/599",
@@ -533,7 +849,16 @@
       "service_notes": "",
       "links": [
         "https://jeronimoburger.com.br/"
-      ]
+      ],
+      "description": "Madero e Jeronimo Burger em um único restaurante conceito, trazendo a combinação dos tradicionais burgers do Madero com os smash burgers do Jeronimo. Oferece também para seus clientes um local amplo e várias opções de refeições.",
+      "website": "https://jeronimoburger.com.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1431610399"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/bakos-hamburgueria/601",
@@ -550,7 +875,16 @@
       "links": [
         "https://www.instagram.com/bakosmarilia/",
         "https://www.facebook.com/bakosmarilia/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/bakosmarilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996182340"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/freakburguer/602",
@@ -562,9 +896,20 @@
       ],
       "address_raw": "Av. Rio Branco, 658 - Alto Cafezal, Marília - SP, 17539-013 – 014 99811-1829.",
       "phone": "14998111829",
-      "opening_hours": "De terça a domingo das 18:30 às 23:00. http://www.freakburguer.com.br/",
+      "opening_hours": "De terça a domingo das 18:30 às 23:00.",
       "service_notes": "",
-      "links": []
+      "links": [
+        "http://www.freakburguer.com.br/"
+      ],
+      "description": "Oferece serviços de: Refeição no local, retirada na porta e entrega sem contato.",
+      "website": "http://www.freakburguer.com.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998111829"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/dom-portuga-hamburgueria/603",
@@ -581,7 +926,18 @@
       "links": [
         "https://www.instagram.com/domportuga_/",
         "https://instagram.com/domportuga_unidade2?igshid=MzMyNGUyNmU2YQ"
-      ]
+      ],
+      "description": "Hamburgueria com ótimo atendimento e ampla variedade de lanches e porções, local ambiente familiar e para encontrar os amigos.",
+      "website": "https://www.instagram.com/domportuga_/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996730011",
+        "1431139066",
+        "14998441212"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/qdb-grill/604",
@@ -597,7 +953,16 @@
       "service_notes": "",
       "links": [
         "https://www.instagram.com/explore/locations/617323974949621/qdb-grill/"
-      ]
+      ],
+      "description": "Oferece serviços de: Refeição no local, retirada na porta e entrega sem contato.",
+      "website": "https://www.instagram.com/explore/locations/617323974949621/qdb-grill/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996634311"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/ruffus-burguer-house/605",
@@ -609,12 +974,21 @@
       ],
       "address_raw": "Rua. Cel. José Brás, 469 - Alto Cafezal, Marília - SP, 17501-570 – 014 3367-3002.",
       "phone": "1433673002",
-      "opening_hours": "De domingo a quinta feira das 18:30 às 23:30. De sexta e sábado 18:30 à 00:30",
+      "opening_hours": "De domingo a quinta feira das 18:30 às 23:30. De sexta e sábado 18:30 à 00:30 Terça feira fechado",
       "service_notes": "",
       "links": [
         "https://www.instagram.com/ruffusburgerhouse/",
         "https://www.facebook.com/RuffusBurgerHouse/?locale=pt_BR"
-      ]
+      ],
+      "description": "A Ruffus Burger House foi inspirada em lanchonetes tradicionais americanas. Trazendo com fidelidade.",
+      "website": "https://www.instagram.com/ruffusburgerhouse/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433673002"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/burger-king/524",
@@ -629,7 +1003,15 @@
       "service_notes": "Opções de serviço",
       "links": [
         "https://www.burgerking.com.br/cardapio"
-      ]
+      ],
+      "opening_hours": "Todos os dias das 10:00 às 04:00 da madrugada burgerking.com.br",
+      "description": "Rede de fast-food famosa com hambúrgueres grelhados, batata frita e milk-shakes.",
+      "website": "https://www.burgerking.com.br/cardapio",
+      "menu_url": "https://www.burgerking.com.br/cardapio",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/mc-donalds/541",
@@ -641,11 +1023,22 @@
       ],
       "address_raw": "Av. Tiradentes, 204 – Fragata – Marília SP – (14) 3454 6633",
       "phone": "1434546633",
-      "service_notes": "Opções de serviço:",
+      "service_notes": "Opções de serviço: Refeições no local - Para viagem.",
       "links": [
         "https://www.mcdonalds.com.br/?utm_source=google&utm_medium=cpc&utm_campaign=food_ordering_deliveryMRD",
-        "https://api-mcd-ecommerce.appmcdonalds.com/qr?c=BR&r=MRD&utm_source=google&utm_medium=cpc&utm_campaign=food_ordering_mopMRD"
-      ]
+        "https://api-mcd-ecommerce.appmcdonalds.com/qr?c=BR&r=MRD&utm_source=google&utm_medium=cpc&utm_campaign=food_ordering_mopMRD",
+        "https://www.mcdonalds.com.br"
+      ],
+      "opening_hours": "",
+      "description": "McDonald's Corporation é a maior cadeia mundial de restaurantes de fast food de hambúrguer",
+      "website": "https://www.mcdonalds.com.br",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434546633"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/grao-cafe--cafeteria/945",
@@ -661,7 +1054,16 @@
       "service_notes": "",
       "links": [
         "https://www.instagram.com/graocafe_cafeteria/"
-      ]
+      ],
+      "description": "Oferece serviços de: Retirada na porta, entrega sem contato, serviços no local e para viagem.",
+      "website": "https://www.instagram.com/graocafe_cafeteria/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997151501"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/bom-dia---emporio-e-cafeteria/946",
@@ -678,7 +1080,16 @@
       "links": [
         "https://www.instagram.com/emporio.bomdia/?hl=pt",
         "https://www.facebook.com/people/Bom-Dia-Emp%C3%B3rio-Cafeteria/61572309980054/#"
-      ]
+      ],
+      "description": "Oferece serviços de: Retirada na porta, entrega sem contato, serviços no local e para viagem.",
+      "website": "https://www.instagram.com/emporio.bomdia/?hl=pt",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997529331"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/dell-cafe-sucos-e-salgados/870",
@@ -695,7 +1106,17 @@
       "links": [
         "https://www.instagram.com/cafe.dell/",
         "https://www.facebook.com/dellcafe/?locale=pt_BR"
-      ]
+      ],
+      "description": "Local com ambiente simples e muito agradável, para tomar um café especial todos os dias. Com deliciosas opções em salgados, lanches, sucos e refrigerantes.",
+      "website": "https://www.instagram.com/cafe.dell/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434541552",
+        "14991265337"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/cafe-ulltra/871",
@@ -711,7 +1132,16 @@
       "service_notes": "",
       "links": [
         "https://www.instagram.com/ulltracafe/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/ulltracafe/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998305793"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/cafezin-cafeteria/873",
@@ -727,7 +1157,16 @@
       "service_notes": "",
       "links": [
         "https://www.instagram.com/cafezin_cafeteria/"
-      ]
+      ],
+      "description": "Oferece serviços de: Refeição no local e para viagem.",
+      "website": "https://www.instagram.com/cafezin_cafeteria/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14981347659"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/cafe-sao-bento/874",
@@ -741,7 +1180,14 @@
       "phone": "",
       "opening_hours": "De segunda a sexta feira das 07:00 às 17:00 Sábado das 07:00 às 14:30",
       "service_notes": "",
-      "links": []
+      "links": [],
+      "description": "Uma das cafeterias mais tradicionais da cidade, conta com um ambiente simples e cheio de histórias, local ideal para tomar aquele café raiz.",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/cafe-cb-to-go-marilia/875",
@@ -755,7 +1201,18 @@
       "phone": "14991895885",
       "opening_hours": "De segunda a sexta feira das 08:00 às 18:00 Sábado das 08:00 às 12:00",
       "service_notes": "",
-      "links": []
+      "links": [
+        "https://www.facebook.com/people/CB-to-Go-Mar%C3%ADlia/61555739018055/"
+      ],
+      "description": "Local aconchegante para tomar um café, que pode ser um expresso, café gelado, avelã, entre outros, acompanhado de vários tipos de doces e salgados oferecidos no cardápio.",
+      "website": "https://www.facebook.com/people/CB-to-Go-Mar%C3%ADlia/61555739018055/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14991895885"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/cafe-do-douglas/876",
@@ -772,7 +1229,16 @@
       "links": [
         "https://www.instagram.com/cafedodouglas/",
         "https://www.facebook.com/djrcafee/"
-      ]
+      ],
+      "description": "Oferece serviços de: Retirada na porta, entrega sem contato, serviços no local e para viagem.",
+      "website": "https://www.instagram.com/cafedodouglas/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998098564"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/coffees-a-casa-do-cafe/877",
@@ -788,7 +1254,17 @@
       "service_notes": "",
       "links": [
         "https://www.instagram.com/coffeesbr/"
-      ]
+      ],
+      "description": "Oferece serviços de: Retirada na porta, entrega sem contato, serviços no local e para viagem.",
+      "website": "https://www.instagram.com/coffeesbr/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434323870",
+        "14991076174"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/go-coffee--marilia/596",
@@ -804,7 +1280,16 @@
       "service_notes": "",
       "links": [
         "https://www.instagram.com/lojagocoffee.marilia/"
-      ]
+      ],
+      "description": "Ambiente agradável com maravilhoso cookies e bebidas quentes e frapuccino.",
+      "website": "https://www.instagram.com/lojagocoffee.marilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998591213"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/caroll-cafe/597",
@@ -816,9 +1301,20 @@
       ],
       "address_raw": "Rua. Bororós, 111 - Sen. Salgado Filho, Marília - SP, 17502-560 – 014 3413-8033.",
       "phone": "1434138033",
-      "opening_hours": "De segunda a sexta feira das 08:00 às 17:30. http://www.facebook.com.br/cafecarolmarilia",
+      "opening_hours": "De segunda a sexta feira das 08:00 às 17:30.",
       "service_notes": "",
-      "links": []
+      "links": [
+        "http://www.facebook.com.br/cafecarolmarilia"
+      ],
+      "description": "Oferece serviços de: Refeições no local e para viagem.",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434138033"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/cafe-do-feirante/587",
@@ -828,7 +1324,7 @@
       "categories": [
         "Cafeterias"
       ],
-      "address_raw": "Av. Carlos Pavarini, 233 - Loja 15 - Parque das Indústrias, Marília - SP, 17519-680 - 014 3367-0657.",
+      "address_raw": "Rua. São Luiz, 1171 - Centro, Marília - SP, 17500-002 – 014 3432-3605.",
       "phone": "1434323605",
       "opening_hours": "Consultar pelo site",
       "service_notes": "",
@@ -836,6 +1332,21 @@
         "https://www.facebook.com/cafedofeirantesaoluiz",
         "https://www.instagram.com/cafedofeirantehc/",
         "https://www.facebook.com/cafedofeiranteconfianca/?locale=pt_BR"
+      ],
+      "description": "Espaço gastronômico acolhedor que serve cafés e acompanhamentos, entre lanches balanceados e porções leves.",
+      "website": "https://www.facebook.com/cafedofeirantesaoluiz",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434323605",
+        "1434325161",
+        "1433670657"
+      ],
+      "branch_addresses": [
+        "Unidade 1: Rua. São Luiz, 1171 - Centro, Marília - SP, 17500-002 – 014 3432-3605.",
+        "Unidade 2: Rua. Dr. Reinaldo Machado, 158 - Fragata, Marília - SP, 17519-080 – 014 3432-5161.",
+        "Unidade 3: Av. Carlos Pavarini, 233 - Loja 15 - Parque das Indústrias, Marília - SP, 17519-680 - 014 3367-0657."
       ]
     },
     {
@@ -848,11 +1359,21 @@
       ],
       "address_raw": "Rua. Paes Leme, 88 - Centro, Marília - SP, 17500-150 – 014 3413-8488",
       "phone": "1434138488",
-      "opening_hours": "De segunda a sábado das 06:30 às 22:00. http://facebook.com/orlybagueteria",
+      "opening_hours": "De segunda a sábado das 06:30 às 22:00.",
       "service_notes": "",
       "links": [
-        "https://facebook.com/orlybagueteria"
-      ]
+        "https://facebook.com/orlybagueteria",
+        "http://facebook.com/orlybagueteria"
+      ],
+      "description": "Diversos tipos de pães com destaque à baguete, mais doces, bolos e tortas, lanches, ambiente tranquilo.",
+      "website": "https://facebook.com/orlybagueteria",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434138488"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/wod-cafe/589",
@@ -866,7 +1387,18 @@
       "phone": "14996492549",
       "opening_hours": "De segunda a sexta feira das 08:00 às 18:00. Aos sábados das 08:00 às 12:00",
       "service_notes": "",
-      "links": []
+      "links": [
+        "http://wodcafe.com.br/"
+      ],
+      "description": "Oferece serviços de: Retirada na porta, entrega sem contato, serviços no local e para viagem.",
+      "website": "http://wodcafe.com.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996492549"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pura-beach-cafe/590",
@@ -878,11 +1410,20 @@
       ],
       "address_raw": "Av. Jesus Montolar, 1200 L - Fragata, Marília - SP, 17519-211 – 014 99904-0828",
       "phone": "14999040828",
-      "opening_hours": "De segunda a sexta feira das 07:00 às 22:00. Aos sábados das 08:00 às 20:00",
+      "opening_hours": "De segunda a sexta feira das 07:00 às 22:00. Aos sábados das 08:00 às 20:00 Domingo das 08:00 às 16:30",
       "service_notes": "",
       "links": [
         "https://www.instagram.com/purabeachcafe/"
-      ]
+      ],
+      "description": "Oferece serviços de: Retirada na porta, entrega sem contato, serviços no local e para viagem.",
+      "website": "https://www.instagram.com/purabeachcafe/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14999040828"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/terrazzo-marilia/591",
@@ -898,7 +1439,16 @@
       "service_notes": "",
       "links": [
         "https://www.instagram.com/terrazzomarilia?igsh=eHVsOTh3bXI4N3hu"
-      ]
+      ],
+      "description": "Oferece serviços de: Retirada na porta, entrega sem contato, serviços no local e para viagem.",
+      "website": "https://www.instagram.com/terrazzomarilia?igsh=eHVsOTh3bXI4N3hu",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997507337"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/juliana-iori-doces-cafe-e-bistro/592",
@@ -914,7 +1464,16 @@
       "service_notes": "",
       "links": [
         "https://www.instagram.com/iorijuliana"
-      ]
+      ],
+      "description": "Oferece serviços de: Retirada na porta, entrega sem contato, serviços no local e para viagem.",
+      "website": "https://www.instagram.com/iorijuliana",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996296003"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/santo-espresso/593",
@@ -930,7 +1489,16 @@
       "service_notes": "",
       "links": [
         "https://www.instagram.com/santoespressocafe/"
-      ]
+      ],
+      "description": "Café de qualidade, produção própria de doces e lanches, ambientes aconchegantes e receptivos!",
+      "website": "https://www.instagram.com/santoespressocafe/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14991885996"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/hachimitsu/564",
@@ -945,7 +1513,17 @@
       "service_notes": "Opções de serviço",
       "links": [
         "https://www.instagram.com/hachimitsumarilia/"
-      ]
+      ],
+      "opening_hours": "",
+      "description": "Confeitaria fina, oferecendo uma grande variedade de pratos frios e quentes, sanduíches, salgados, doces e bebidas, para serem consumidos no local ou levados. Conta com padaria tradicional completa.",
+      "website": "https://www.instagram.com/hachimitsumarilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1420300701"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/grappa-caffe/525",
@@ -961,7 +1539,16 @@
       "service_notes": "",
       "links": [
         "https://www.instagram.com/grappacaffe/?hl=pt"
-      ]
+      ],
+      "description": "Cafeteria Grappa Caffé, oferece um espaço aconchegante e propício para apreciar bebidas feitas com café, lanches rápidos, bolos e doces.",
+      "website": "https://www.instagram.com/grappacaffe/?hl=pt",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433673761"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/la-bamba-food/543",
@@ -973,11 +1560,21 @@
       ],
       "address_raw": "Av. Rio Branco, 1266 - Alto Cafezal, Marília – SP - (14) 99800-2021.",
       "phone": "14998002021",
-      "service_notes": "Opções de serviço: Refeição no local · Para viagem. E Compra:",
+      "service_notes": "Opções de serviço: Refeição no local · Para viagem. E Compra: ifood.com.br",
       "links": [
         "https://www.ifood.com.br/delivery/marilia-sp/nabrasa-restaurante-e-churrascaria-alto-cafezal/24649301-c773-436d-98a8-449204e14721?utm_medium=ReserveGoogle",
         "https://www.instagram.com/labamba.food/"
-      ]
+      ],
+      "opening_hours": "Terça à Sexta das 11:30 às 14:00 e das 18:30 às 23:00 Sábado e Domingo das 18:30 às 23:00",
+      "description": "Culinária Mexicana, oferecendo opções de entradas e pratos tradicionais à lá carte e rodízio com diversas opções, aberto para almoço e jantar durante semana e jantar aos finais de semana.",
+      "website": "https://www.instagram.com/labamba.food/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998002021"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/chilis-tex-mex-comida-mexicana/544",
@@ -989,11 +1586,21 @@
       ],
       "address_raw": "Rua Nicola Ricci, 310 - Polon, Marília - SP, 17507-210 – (14) 99866-6398.",
       "phone": "14998666398",
-      "service_notes": "Opções de serviço: Refeição no local · Para viagem. E Compra:",
+      "service_notes": "Opções de serviço: Refeição no local · Para viagem. E Compra: ifood.com.br",
       "links": [
         "https://www.ifood.com.br/delivery/marilia-sp/nabrasa-restaurante-e-churrascaria-alto-cafezal/24649301-c773-436d-98a8-449204e14721?utm_medium=ReserveGoogle",
         "https://www.instagram.com/chili_stexmex/"
-      ]
+      ],
+      "opening_hours": "Terça e quarta feira das 18:00 às 22:00 Quinta feira e sexta feira das 18:00 às 23:00 Sábado e Domingo das 18:00 às 23:00",
+      "description": "O chili’s tex mex é um restaurante mexicano, voltado para o público amante desta gastronomia, culinária típica de um jeito simples e saborosa, oferece também diversas opções vegetarianas e veganas.",
+      "website": "https://www.instagram.com/chili_stexmex/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998666398"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/ting-thai/745",
@@ -1009,7 +1616,16 @@
       "service_notes": "",
       "links": [
         "https://www.instagram.com/tingthai_delivery/"
-      ]
+      ],
+      "description": "Comida Tailandesa, com ótimo atendimento telefônico e balcão de retiradas atendimento rápido para quem gosta de Delivery.",
+      "website": "https://www.instagram.com/tingthai_delivery/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997625999"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/sugoi-kansha-restaurante-japones/555",
@@ -1021,9 +1637,20 @@
       ],
       "address_raw": "Av. Rio Branco, 594 – Alto Cafezal – Marília SP – (14) 3316 2533",
       "phone": "1433162533",
-      "opening_hours": "Segunda a quarta-feira das 19:00h às 23:00h, quinta, sexta e sábado das 19:00h às 23:00h. http://www.sugoikansha.com/",
+      "opening_hours": "Segunda a quarta-feira das 19:00h às 23:00h, quinta, sexta e sábado das 19:00h às 23:00h.",
       "service_notes": "Opções de serviço: Refeição no local · Drive-through.",
-      "links": []
+      "links": [
+        "http://www.sugoikansha.com/"
+      ],
+      "description": "Restaurante serve iguarias japonesas contemporâneas em porções chamativas, em ambiente espaçoso e sereno.",
+      "website": "http://www.sugoikansha.com/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433162533"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/mr-chang-comida-chinesa-delivery/556",
@@ -1035,9 +1662,20 @@
       ],
       "address_raw": "Rua. Vinte e Quatro de Dezembro, 1574 - Alto Cafezal, Marília - SP, 17504-010 – (14) 3413-1115.",
       "phone": "1434131115",
-      "opening_hours": "Terça a domingo das 11:00h às 14:00h , 18:00 às 22:00h http://www.mrchang.com.br/",
-      "service_notes": "Opções de serviço:",
-      "links": []
+      "opening_hours": "Terça a domingo das 11:00h às 14:00h , 18:00 às 22:00h",
+      "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
+      "links": [
+        "http://www.mrchang.com.br/"
+      ],
+      "description": "Receitas clássicas da cozinha chinesa fumegante, com atendimento telefônico e balcão de retiradas atendimento rápido para quem gosta de Delivery.",
+      "website": "http://www.mrchang.com.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434131115"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/yakitai-yakisoba-delivery-marilia/557",
@@ -1049,9 +1687,20 @@
       ],
       "address_raw": "Rua. XV de Novembro, 860 - Centro - Centro, Marília - SP, 17500-050 – (14) 99111-7203.",
       "phone": "14991117203",
-      "opening_hours": "Segunda a sábado das 11:00h às 14:00h, 18:00 às 22:00. http://www.yakitaimarilia.com.br/",
+      "opening_hours": "Segunda a sábado das 11:00h às 14:00h, 18:00 às 22:00.",
       "service_notes": "",
-      "links": []
+      "links": [
+        "http://www.yakitaimarilia.com.br/"
+      ],
+      "description": "Comida oriental, com ótimo atendimento telefônico e balcão de retiradas atendimento rápido para quem gosta de Delivery.",
+      "website": "http://www.yakitaimarilia.com.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14991117203"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/daruma-temaki-roll---restaurante-japones/558",
@@ -1063,9 +1712,20 @@
       ],
       "address_raw": "Rua. Pedro Preti, 6 - Jardim Maria Izabel, Marília - SP, 17516-340 – (14) 3434-0044.",
       "phone": "1434340044",
-      "opening_hours": "Segunda a domingo das 18:00h às 23:30h. http://darumatemakirolls.com.br/",
+      "opening_hours": "Segunda a domingo das 18:00h às 23:30h.",
       "service_notes": "Opções de serviço: Refeição no local · Retirada na porta.",
-      "links": []
+      "links": [
+        "http://darumatemakirolls.com.br/"
+      ],
+      "description": "Restaurante serve um ótimo rodízio de iguarias japonesas contemporâneas em porções chamativas, em ambiente espaçoso e agradável para toda família.",
+      "website": "http://darumatemakirolls.com.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434340044"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/buddha-sushi/559",
@@ -1078,10 +1738,19 @@
       "address_raw": "Av. Sampaio Vidal, 45A - Centro, Marília - SP, 17525-040 – (14) 99733-2025.",
       "phone": "14997332025",
       "opening_hours": "Terça a domingo das 19:00h às 23:00h.",
-      "service_notes": "Opções de serviço:",
+      "service_notes": "Opções de serviço: Refeição no local · Retirada na porta.",
       "links": [
         "https://app.cardapioweb.com/buddha_sushi?fbclid=PAZXh0bgNhZW0CMTEAAaaGYwZOgUGanoPa2ip1x_DlwzRHEZNFnloX8om_gWJSaOO543esuARvbak_aem_I6r0Q4zSx14jvTK5kr0VCA"
-      ]
+      ],
+      "description": "Restaurante Oriental com ótimo atendimento, várias opções de pratos e algumas comidas chinesas.",
+      "website": "https://app.cardapioweb.com/buddha_sushi?fbclid=PAZXh0bgNhZW0CMTEAAaaGYwZOgUGanoPa2ip1x_DlwzRHEZNFnloX8om_gWJSaOO543esuARvbak_aem_I6r0Q4zSx14jvTK5kr0VCA",
+      "menu_url": "https://app.cardapioweb.com/buddha_sushi?fbclid=PAZXh0bgNhZW0CMTEAAaaGYwZOgUGanoPa2ip1x_DlwzRHEZNFnloX8om_gWJSaOO543esuARvbak_aem_I6r0Q4zSx14jvTK5kr0VCA",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997332025"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/japakitos---restaurante-japones/560",
@@ -1094,10 +1763,19 @@
       "address_raw": "R. Dr. Reinaldo Machado, 178 - Fragata, Marília - SP, 17509-200 – (14) 99126-9856.",
       "phone": "14991269856",
       "opening_hours": "Segunda a sexta feira das 11:00h às 14:00h , 18:30 Sábado das às 18:00 às 22:30.",
-      "service_notes": "Opções de serviço:",
+      "service_notes": "Opções de serviço: Refeição no local · Drive-through.",
       "links": [
         "https://japakitos.pedidosite.com.br/"
-      ]
+      ],
+      "description": "O restaurante Oriental Gourmet oferece um cardápio variado com o melhor da culinária japonesa.",
+      "website": "https://japakitos.pedidosite.com.br/",
+      "menu_url": "https://japakitos.pedidosite.com.br/",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14991269856"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/casa-do-yakisoba-marilia/561",
@@ -1111,7 +1789,17 @@
       "phone": "14998379801",
       "opening_hours": "Segunda a domingo das 18:30h às 23:30h.",
       "service_notes": "Opções de serviço",
-      "links": []
+      "links": [],
+      "description": "Restaurantes conhecido pelas suas gastronomias Chinesas, com vários pratos e sabores agridoces.",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998379801",
+        "1499600952"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/sushi-alpha-marilia/562",
@@ -1127,7 +1815,16 @@
       "service_notes": "",
       "links": [
         "https://www.instagram.com/sushialphamarilia/?hl=pt"
-      ]
+      ],
+      "description": "Sushi Alpha oferece uma gastronomia japonesa com ótimo atendimento e um local bem descontraído.",
+      "website": "https://www.instagram.com/sushialphamarilia/?hl=pt",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998229078"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/maad-sushi/563",
@@ -1143,7 +1840,16 @@
       "service_notes": "Opções de serviço",
       "links": [
         "https://www.instagram.com/maad_sushi/"
-      ]
+      ],
+      "description": "Restaurante com gastronomia japonesa, com músicas ao vivo e vários drinks.",
+      "website": "https://www.instagram.com/maad_sushi/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14920021219"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/bento-sushi/547",
@@ -1159,7 +1865,17 @@
       "links": [
         "https://www.facebook.com/bento.mariliasp/",
         "https://deliveryoriental.com.br/bentosushimarilia"
-      ]
+      ],
+      "opening_hours": "Segunda a Sábado das 10h45 às 13h30 e das 18h30 às 22h30",
+      "description": "Além do restaurante com diversas opções de pratos tradicionais e um ambiente belíssimo, o",
+      "website": "https://deliveryoriental.com.br/bentosushimarilia",
+      "menu_url": "https://deliveryoriental.com.br/bentosushimarilia",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1432216522"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/sakura-oriental-gourmet/548",
@@ -1172,7 +1888,19 @@
       "address_raw": "Rua. Álvares Cabral, 426 - Centro, Marília - SP, 17501-100 – (14) 99869-6465.",
       "phone": "14998696465",
       "service_notes": "",
-      "links": []
+      "links": [
+        "http://www.facebook.com.br/sakuraoriental"
+      ],
+      "opening_hours": "Segunda a Sábado das 11 às 13h30 e das 18h às 22h30",
+      "description": "O restaurante Sakurá Oriental Gourmet oferece um cardápio variado com o melhor da culinária japonesa: desde pratos tradicionais, como sushis, sashimis, temakis, yakissoba e tempurá, até as exclusividades gourmet da casa, como o nigiri flambado.",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998696465"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/kozan-restaurante-japones/549",
@@ -1190,7 +1918,17 @@
         "https://www.google.com/search?q=kosan&rlz=1C1AVFA_enBR810BR819&oq=kosan&aqs=chrome..69i57j0i10i433j0j46i10j0j0i10j46i10i175i199j0i10l3.7367j0j7&sourceid=chrome&ie=UTF-8",
         "https://www.instagram.com/kozansushimarilia/",
         "https://www.kozan.com.br/"
-      ]
+      ],
+      "description": "Amplo cardápio japonês com destaque ao rodízio, opções à lá carte e ambiente familiar com entrega em domicílio.",
+      "website": "https://www.kozan.com.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434136607",
+        "14996151290"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/muralha-restaurante-chines/550",
@@ -1202,11 +1940,20 @@
       ],
       "address_raw": "R. Dr. Joaquim de Abreu Sampaio Vidal, 101 - Alto Cafezal, Marília - SP, 17504-400 – (14) 3433 3562.",
       "phone": "1434333562",
-      "opening_hours": "Segunda das 11:00h às 14:00h , 18:30 às 23:00h, Terça-feira fechado",
+      "opening_hours": "Segunda das 11:00h às 14:00h , 18:30 às 23:00h, Terça-feira fechado Quarta a domingo das 11:00h às 14:00h, 18:30 às 23:00h",
       "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
       "links": [
         "https://www.facebook.com/Restaurante-Muralha-Mar%C3%ADlia-1494447107469075/timeline/"
-      ]
+      ],
+      "description": "Restaurante chinês de pratos tradicionais fartos, aperitivos, sopas e sobremesas, ambiente simples.",
+      "website": "https://www.facebook.com/Restaurante-Muralha-Mar%C3%ADlia-1494447107469075/timeline/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434333562"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/sushimaki-temaki--rolls/552",
@@ -1218,9 +1965,20 @@
       ],
       "address_raw": "Avenida das Esmeraldas, 31 - Jardim Tangara Marília – SP - (14) 3453-2210",
       "phone": "1434532210",
-      "opening_hours": "Segunda a sábado das 18:00h às 00:00h http://www.sushimaki.net.br/",
+      "opening_hours": "Segunda a sábado das 18:00h às 00:00h",
       "service_notes": "Opções de serviço: Refeição no local · Retirada na porta.",
-      "links": []
+      "links": [
+        "http://www.sushimaki.net.br/"
+      ],
+      "description": "Temakis, sashimis e outras comidas japonesas, em ambiente descontraído com área externa e serviço de entrega.",
+      "website": "http://www.sushimaki.net.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434532210"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/sushimaki/553",
@@ -1235,8 +1993,18 @@
       "opening_hours": "Segunda a sábado das 19:00h às 23:30h",
       "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
       "links": [
-        "https://loja.neemo.com.br/sushimaki"
-      ]
+        "https://loja.neemo.com.br/sushimaki",
+        "http://deliveryapp.neemo.com.br/delivery/912/menu"
+      ],
+      "description": "Amplo cardápio japonês com destaque ao rodízio, com várias opções e ambiente familiar.",
+      "website": "https://loja.neemo.com.br/sushimaki",
+      "menu_url": "https://loja.neemo.com.br/sushimaki",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14999090831"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/chaplin/569",
@@ -1249,8 +2017,19 @@
       "address_raw": "Av. República, 129 – Cascata – Marília SP – (14) 3413 2411",
       "phone": "1434132411",
       "opening_hours": "De quarta à sexta das 17:00h às 23:00h Sábados, domingos das 11:00h às 23:00h.",
-      "service_notes": "Opções de serviço:",
-      "links": []
+      "service_notes": "Opções de serviço: Refeição no local · Retirada na porta.",
+      "links": [
+        "https://www.chaplinmarilia.com.br"
+      ],
+      "description": "Restaurante espaçoso e festivo, serve grande opção de pratos em buffet ou à la carte, em mesas dentro ou fora.",
+      "website": "https://www.chaplinmarilia.com.br",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434132411"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/cafe-do-lado-bar--bistro/872",
@@ -1262,11 +2041,20 @@
       ],
       "address_raw": "Av. das Esmeraldas, 11 - Jardim Tangara, Marília - SP, 17516-000 014 3414-1779 Reservas: (14) 981232185",
       "phone": "1434141779",
-      "opening_hours": "De segunda e terça feira das 18:30 às 23:00 De quarta feira a sexta feira das 11:00 às 14:00 / 18:30 às 23:00",
+      "opening_hours": "De segunda e terça feira das 18:30 às 23:00 De quarta feira a sexta feira das 11:00 às 14:00 / 18:30 às 23:00 Sábado e domingo das 11:00 às 00:00",
       "service_notes": "",
       "links": [
         "https://www.instagram.com/cafedolado/"
-      ]
+      ],
+      "description": "Ponto convidativo de cafés especiais e lanches artesanais entre pratos individuais balanceados e coquetéis.",
+      "website": "https://www.instagram.com/cafedolado/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434141779"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/casa-da-sogra---petiscaria/842",
@@ -1283,7 +2071,16 @@
       "links": [
         "https://www.instagram.com/casadasograpetiscaria/",
         "https://www.facebook.com/p/Casa-da-Sogra-Petiscaria-100087765877340/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/casadasograpetiscaria/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997435176"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/lounge-277/837",
@@ -1300,7 +2097,16 @@
       "links": [
         "https://www.instagram.com/lounge277/",
         "https://www.facebook.com/facelounge277/"
-      ]
+      ],
+      "description": "Bar ao ar livre oferece para o seus clientes, sanduíches e porções, além de cachaças e cervejas, conta com um ambiente descolado, com música e esportes.",
+      "website": "https://www.instagram.com/lounge277/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997040277"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/lupuleira-cervejaria/838",
@@ -1317,7 +2123,16 @@
       "links": [
         "https://www.instagram.com/lupuleiracervejaria/",
         "https://www.facebook.com/lupuleiracervejaria/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/lupuleiracervejaria/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997879513"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/paiol-cervejaria-e-petiscaria/839",
@@ -1334,7 +2149,16 @@
       "links": [
         "https://www.instagram.com/paiol_marilia/",
         "https://www.facebook.com/paiolcervejariaepetiscaria/?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/paiol_marilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433674044"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/xeque-mate/840",
@@ -1351,7 +2175,16 @@
       "links": [
         "https://www.instagram.com/xeque_mate_retro_bar/",
         "https://www.facebook.com/XequeMateRetroBar/?ref=_xav_ig_profile_page_web#"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/xeque_mate_retro_bar/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1498673473"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/bar-santa-madalena/841",
@@ -1363,12 +2196,21 @@
       ],
       "address_raw": "Av. das Esmeraldas, 127 - Jardim Tangara, Marília - SP, 17516-000 – 014 3434-0316.",
       "phone": "1434340316",
-      "opening_hours": "Quarta a Sexta feira das 19:00 à 01:00. Aos Sábados das 19:00 às 03:00.",
+      "opening_hours": "Quarta a Sexta feira das 19:00 à 01:00. Aos Sábados das 19:00 às 03:00. Domingo das 19:00 à 01:00.",
       "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
       "links": [
         "https://www.instagram.com/barsantamadalena/",
         "https://www.facebook.com/barsantamadalena/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/barsantamadalena/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434340316"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/cupim-bar-e-restaurante/570",
@@ -1381,8 +2223,20 @@
       "address_raw": "Av. Presidente Roosevelt, 4 – Boa Vista – Marília SP – (14) 3454 2361",
       "phone": "1434542361",
       "opening_hours": "De segunda a sábado das 10:00h às 00:00h Domingos das 10:00h às 23:00h.",
-      "service_notes": "Opções de serviço:",
-      "links": []
+      "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
+      "links": [
+        "https://www.cupimdemarilia.com.br"
+      ],
+      "description": "Culinária do Brasil em versões encorpadas de grelhados e acompanhamentos, em ambiente movimentado e familiar.",
+      "website": "https://www.cupimdemarilia.com.br",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434542361",
+        "14999006130"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/agua-doce-cachacaria/571",
@@ -1394,9 +2248,20 @@
       ],
       "address_raw": "Av. Sampaio Vidal, 115 A – Barbosa – Marília SP – (14) 3301 2587",
       "phone": "1433012587",
-      "opening_hours": "De terça à sexta das 18:00h às 23:00h, sábados das 12:00h às 23:00h, e nos domingos das 11:30h às 15:00h. www.aguadoce.com.br",
-      "service_notes": "Opções de serviço:",
-      "links": []
+      "opening_hours": "De terça à sexta das 18:00h às 23:00h, sábados das 12:00h às 23:00h, e nos domingos das 11:30h às 15:00h.",
+      "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
+      "links": [
+        "https://www.aguadoce.com.br"
+      ],
+      "description": "ÁGUA DOCE MARÍLIA RESTAURANTE CACHAÇARIA BAR E CHOPERIA",
+      "website": "https://www.aguadoce.com.br",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433012587"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/esquina-do-portuga/572",
@@ -1408,9 +2273,21 @@
       ],
       "address_raw": "Rua 7 de Setembro, 387 – Boa Vista – Marília SP – (14) 3433-4159",
       "phone": "1434334159",
-      "opening_hours": "De segunda à sexta das 18:00h às 00:00h aos Sábados das 12:00h às 00:00h e nos Domingos das 16:00 às 23:00h. www.bardoportugues.com.br",
-      "service_notes": "Opções de serviço:",
-      "links": []
+      "opening_hours": "De segunda à sexta das 18:00h às 00:00h aos Sábados das 12:00h às 00:00h e nos Domingos das 16:00 às 23:00h.",
+      "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
+      "links": [
+        "http://www.bardoportugues.com.br/",
+        "https://www.bardoportugues.com.br"
+      ],
+      "description": "Ambiente descontraído, comida boa, diversos Drinks e Chopp Brahma do jeito que o brasileiro gosta!",
+      "website": "http://www.bardoportugues.com.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434334159"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/bar-do-amorim/573",
@@ -1422,8 +2299,18 @@
       ],
       "address_raw": "R. Júlio de Mesquita, 582 - Jardim Maria Izabel, Marília - SP, 17515-230 - 14 99694-3024",
       "phone": "14996943024",
-      "service_notes": "Opções de serviço:",
-      "links": []
+      "service_notes": "Opções de serviço: Refeição no local · Retirada na porta.",
+      "links": [],
+      "opening_hours": "",
+      "description": "Bar e Espetaria do Amorim, um lugar com grandes momentos e verdadeiras histórias, conta com um ambiente familiar e agradável.",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996943024"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/doctor-beer/574",
@@ -1435,9 +2322,21 @@
       ],
       "address_raw": "Av. Rio Branco, 1331 – Alto Cafezal – Marília SP – (14) 3422 5078-",
       "phone": "1434225078",
-      "opening_hours": "Quarta, quinta, sexta e sábado das 18:00h à 01:00h. www.doctorbeerstore.com.br",
-      "service_notes": "Opções de serviço:",
-      "links": []
+      "opening_hours": "Quarta, quinta, sexta e sábado das 18:00h à 01:00h.",
+      "service_notes": "Opções de serviço: Refeição no local · Retirada na porta.",
+      "links": [
+        "https://www.doctorbeerstore.com.br"
+      ],
+      "description": "Bar com grande variedade de cervejas nacionais e importadas com opções artesanais e ambiente descontraído.",
+      "website": "https://www.doctorbeerstore.com.br",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434225078",
+        "14991291414"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/restaurante-recanto-da-roca/583",
@@ -1451,7 +2350,18 @@
       "phone": "14996202345",
       "opening_hours": "Aberto de segunda à sexta-feira, das 11h30m às 15h e aos domingos das 12h às 15h30 Instagram: @comidamineira_recantodaroca",
       "service_notes": "",
-      "links": []
+      "links": [
+        "https://www.facebook.com/recanto.daroca/?locale=pt_BR"
+      ],
+      "description": "O Restaurante Recanto da Roça (antigo Buteco da Luzia) oferece comida mineira de qualidade, doces artesanais e uma boa cachaça. Possui decoração em estilo rural, com fogão a lenha e ambiente aconchegante para a família. Tem estacionamento e espaço kids.",
+      "website": "https://www.facebook.com/recanto.daroca/?locale=pt_BR",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996202345"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/aeros-bar-pizzaria-e-videoke/947",
@@ -1468,7 +2378,16 @@
       "links": [
         "https://www.instagram.com/aerospizzaria/",
         "https://www.facebook.com/AerosBar/?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/aerospizzaria/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997799321"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pizzaria-do-ito/830",
@@ -1482,7 +2401,18 @@
       "phone": "1434175050",
       "opening_hours": "Terça a domingo das 18:00 às 00:00",
       "service_notes": "Opções de serviço: Opções de serviço: Retirada na porta. Entrega sem contato. Refeição no local.",
-      "links": []
+      "links": [],
+      "description": "Pizzas e sanduíches variados, além de porções, pratos e bebidas, em espaço familiar e descontraído.",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434175050",
+        "1434173656",
+        "14991216796"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pizzaria-do-ze/831",
@@ -1499,7 +2429,16 @@
       "links": [
         "https://www.instagram.com/pizzariadozemarilia/",
         "https://www.facebook.com/p/Pizzaria-do-Z%C3%A9-100063996374462/?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/pizzariadozemarilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997170564"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pizzaria-casa-da-pizza-cascata/832",
@@ -1511,11 +2450,20 @@
       ],
       "address_raw": "Av. República, 2859 - Palmital, Marília - SP, 17510-402 – 014 3454-5802.",
       "phone": "1434545802",
-      "opening_hours": "Terça a quinta feira das 17:45 às 23:45 Sexta e sábado das 17:45 às 00:30",
+      "opening_hours": "Terça a quinta feira das 17:45 às 23:45 Sexta e sábado das 17:45 às 00:30 Domingo das 17:45 ás 23:30",
       "service_notes": "Opções de serviço: Opções de serviço: Retirada na porta. Entrega sem contato. Refeição no local.",
       "links": [
         "https://www.instagram.com/pizzariacascata.marilia/"
-      ]
+      ],
+      "description": "Diversas pizzas tradicionais, especiais e doces, além de cervejas e jarras de vinho, em ambiente informal.",
+      "website": "https://www.instagram.com/pizzariacascata.marilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434545802"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/beliscao-lanches-e-pizzas/833",
@@ -1532,7 +2480,16 @@
       "links": [
         "https://www.instagram.com/beliscao.lanches.e.pizzas/",
         "https://www.facebook.com/Beliscaomariliaoficial/"
-      ]
+      ],
+      "description": "Ponto de encontro simples e relaxado com sanduíches fartos, petiscos e pizzas, além de bebidas e playground.",
+      "website": "https://www.instagram.com/beliscao.lanches.e.pizzas/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434132743"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/rei-dos-mares-pizzaria-e-hamburgueria/834",
@@ -1549,7 +2506,17 @@
       "links": [
         "https://www.instagram.com/reidosmarespizzaria/",
         "https://www.facebook.com/reidosmarespizzaria/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/reidosmarespizzaria/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996585578",
+        "1433330099"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/o-forno-restaurante-e-pizzaria/819",
@@ -1566,7 +2533,16 @@
       "links": [
         "https://www.instagram.com/oforno.marilia/",
         "https://www.facebook.com/Ofornopizzariabar/photos/a.3746914235343717/4157468550954948/?type=3&source=48&_rdr"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/oforno.marilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434330001"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/porto-pizzaria/820",
@@ -1583,7 +2559,21 @@
       "links": [
         "https://www.instagram.com/porto.pizzaria/",
         "https://www.https:/www.instagram.com/porto.pizzaria/instagram.com/portoaquarius/",
-        "https://www.facebook.com/portopizzariamarilia/?locale=pt_BR"
+        "https://www.facebook.com/portopizzariamarilia/?locale=pt_BR",
+        "https://www.https://www.instagram.com/porto.pizzaria/instagram.com/portoaquarius/"
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/porto.pizzaria/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433673065",
+        "1433672070"
+      ],
+      "branch_addresses": [
+        "UNIDADE 1: Av. da Saudade, 530 - Mirante, Marília - SP, 17503-360 – 014 3367-3065.",
+        "UNIDADE 2: Av. Santo Antônio, 3871 - Santa Tereza, Marília - SP, 17507-220 – 014 3367-2070."
       ]
     },
     {
@@ -1600,8 +2590,20 @@
       "service_notes": "Opções de serviço: Retirada na porta. Entrega sem contato. Refeição no local.",
       "links": [
         "https://fasttelepizza.wabiz.delivery/",
-        "https://fasttelepizza.wabiz.delivery/",
         "https://www.instagram.com/fasttelepizza/"
+      ],
+      "description": "",
+      "website": "https://fasttelepizza.wabiz.delivery/",
+      "menu_url": "https://fasttelepizza.wabiz.delivery/",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434177353",
+        "1433169949"
+      ],
+      "branch_addresses": [
+        "UNIDADE 1: Av. João Ramalho, 1302 - Parque São Jorge, Marília - SP, 17520-240 – 014 3417-7353.",
+        "UNIDADE 2: Av. Sigismundo Nunes de Oliveira, 144 - Jardim Altos do Palmital, Marília - SP, 17512-752 – 014 3316-9949"
       ]
     },
     {
@@ -1619,7 +2621,16 @@
       "links": [
         "https://www.instagram.com/casanossamarilia/",
         "https://www.facebook.com/casanossamarilia/?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/casanossamarilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997453823"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/castelli-pizzas-e-lanches/824",
@@ -1636,7 +2647,17 @@
       "links": [
         "https://www.instagram.com/castellipizzaselanches/",
         "https://www.facebook.com/castellipizzaselanches/?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/castellipizzaselanches/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434818339",
+        "14996818339"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/jp-pizzaria/825",
@@ -1653,7 +2674,18 @@
       "links": [
         "https://www.instagram.com/jppizzaria/",
         "https://pt-br.facebook.com/JpPizzaria/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/jppizzaria/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998241002",
+        "1433674867",
+        "1434175831"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pizzaria-piscuila/826",
@@ -1670,7 +2702,17 @@
       "links": [
         "https://www.instagram.com/pizzariapiscuila/",
         "https://www.facebook.com/piscuilapizzaria/?locale=pt_BR"
-      ]
+      ],
+      "description": "A casa oferece diversos sabores de pizzas, além de refrigerantes, em espaço simples, aconchegante e familiar.",
+      "website": "https://www.instagram.com/pizzariapiscuila/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434336151",
+        "14999066151"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pizzaria-dom-dinho/827",
@@ -1687,7 +2729,17 @@
       "links": [
         "https://www.instagram.com/domdinhopizzaria/",
         "https://www.facebook.com/p/Dom-Dinho-Mar%C3%ADlia-100063593229661/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/domdinhopizzaria/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434332909",
+        "14998002909"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pizzaria-tradicao-paulista/828",
@@ -1704,7 +2756,17 @@
       "links": [
         "https://www.instagram.com/tradicao.paulista/",
         "https://www.facebook.com/tradicaopta/?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/tradicao.paulista/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434177276",
+        "14998539655"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/sos-pizzas/816",
@@ -1718,7 +2780,16 @@
       "phone": "1434222300",
       "opening_hours": "Segunda a sábado 18:00 às 00:30.",
       "service_notes": "Opções de serviço: Retirada na porta. Entrega sem contato. Refeição no local.",
-      "links": []
+      "links": [],
+      "description": "",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434222300"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/buga-pizzaria/817",
@@ -1734,7 +2805,16 @@
       "service_notes": "Opções de serviço: Retirada na porta. Entrega sem contato. Refeição no local.",
       "links": [
         "https://www.facebook.com/bugapizzaria/?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.facebook.com/bugapizzaria/?locale=pt_BR",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997727333"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pizza-canoa/818",
@@ -1746,12 +2826,22 @@
       ],
       "address_raw": "Av. Pedro de Toledo, 2700 - Palmital, Marília - SP, 17510-170 – 014 99822-5636.",
       "phone": "14998225636",
-      "opening_hours": "Terça a domingo das 19:00 às 00:00. http://www.facebook.com/pizzariacanoa2015",
+      "opening_hours": "Terça a domingo das 19:00 às 00:00.",
       "service_notes": "Opções de serviço: Rodízio de pizzas e à la carte com variedade de sabores, opções doces, amplo ambiente e delivery.",
       "links": [
         "https://www.facebook.com/pizzariacanoa2015",
-        "https://www.instagram.com/pizzacanoamarilia/"
-      ]
+        "https://www.instagram.com/pizzacanoamarilia/",
+        "http://www.facebook.com/pizzariacanoa2015"
+      ],
+      "description": "",
+      "website": "https://www.facebook.com/pizzariacanoa2015",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998225636"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/fene-pizza/724",
@@ -1768,7 +2858,18 @@
       "links": [
         "https://pedrotoledo.fenepizzaria.com.br/",
         "https://www.instagram.com/fenepizza/"
-      ]
+      ],
+      "description": "",
+      "website": "https://pedrotoledo.fenepizzaria.com.br/",
+      "menu_url": "https://pedrotoledo.fenepizzaria.com.br/",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998744404",
+        "1434178777",
+        "14998768777"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/saldoce-pizzaria/725",
@@ -1785,7 +2886,16 @@
       "links": [
         "https://www.instagram.com/saldocepizzaria/",
         "https://www.facebook.com/pizzariasaldoce/?locale=pt_BR"
-      ]
+      ],
+      "description": "A SalDoce Pizzaria é tradicional em Marília à 16 anos, servindo Rodízio de pizzas todos os dias, com mesa de frios e porções, Espaguete no Queijo Grana Padano e deliciosas pizzas salgadas e doces.",
+      "website": "https://www.instagram.com/saldocepizzaria/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434321239"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pizzaria-tarantella/726",
@@ -1802,7 +2912,16 @@
       "links": [
         "https://www.instagram.com/tarantellapizzaria.marilia/?hl=pt-br",
         "https://www.facebook.com/tarantella.pizzaria?locale=pt_BR"
-      ]
+      ],
+      "description": "Oferece entradas, pizzas, esfihas, calzone e sobremesas.",
+      "website": "https://www.instagram.com/tarantellapizzaria.marilia/?hl=pt-br",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434535500"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pizzaria-101-sabores/727",
@@ -1814,11 +2933,22 @@
       ],
       "address_raw": "R. Cel. Galdino de Almeida, 449 - Centro, Marília - SP, 17500-100. 014 3413-7284 14 99776-8613.",
       "phone": "1434137284",
-      "opening_hours": "Terça a domingo das 18:00 às 23:00. http://www.101saboresmarilia.com.br/",
+      "opening_hours": "Terça a domingo das 18:00 às 23:00.",
       "service_notes": "Opções de serviço: Retirada na porta. Entrega sem contato.",
       "links": [
+        "http://www.101saboresmarilia.com.br/",
         "https://www.facebook.com/marilia101sabores/?locale=pt_BR"
-      ]
+      ],
+      "description": "Pizza com massa folhada, fina, crocante e sem fermento.",
+      "website": "http://www.101saboresmarilia.com.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434137284",
+        "14997768613"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/queijo-quente-restaurante--pizzaria/728",
@@ -1835,7 +2965,17 @@
       "links": [
         "https://www.instagram.com/queijo_quente_restaurante/",
         "https://www.facebook.com/nossaqueijoquente/?locale=pt_BR"
-      ]
+      ],
+      "description": "Agora na pizzaria Queijo Quente oferecem um cardápio completo com pratos executivos, lanches e pizzas.",
+      "website": "https://www.instagram.com/queijo_quente_restaurante/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998866688",
+        "1434226688"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/fartitos-pizza-marilia/729",
@@ -1853,7 +2993,17 @@
         "https://fartitospizza.com.br/",
         "https://www.instagram.com/fartitospizzamarilia/?hl=pt",
         "https://www.facebook.com/fartitospizzamarilia/"
-      ]
+      ],
+      "description": "Desde 2024, a Fartito’s tem oferecido um completo rodízio de pizzas com mais de 70 sabores de pizzas doces e salgadas, além de macarrão alho e óleo, kibe recheado, fritas, polenta frita, frango à passarinho, panqueca e muito mais.",
+      "website": "https://fartitospizza.com.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433167056",
+        "14988103773"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/mister-pepperoni-pizzaria/730",
@@ -1871,7 +3021,16 @@
         "https://misterpepperoni.byfood.com.br/",
         "https://www.instagram.com/misterpepperonipizzaria/",
         "https://www.facebook.com/people/Mister-Pepperoni/61567769533109/#"
-      ]
+      ],
+      "description": "A pizzaria Mister Pepperoni conta com um rodízio de pizzas gourmet, com sabores irresistíveis e diversificados, feitas no forno à lenha, proporcionando uma experiência gastronômica que conquista todos os paladares.",
+      "website": "https://misterpepperoni.byfood.com.br/",
+      "menu_url": "https://misterpepperoni.byfood.com.br/",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997457900"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pasttini---restaurante-e-pizzaria/731",
@@ -1888,7 +3047,16 @@
       "links": [
         "https://www.instagram.com/pasttinimarilia/",
         "https://www.facebook.com/pasttini.massas/?locale=pt_BR"
-      ]
+      ],
+      "description": "A casa oferece pizzas assadas no forno à lenha, além de pratos e chopes, em ambiente moderno e descontraído.",
+      "website": "https://www.instagram.com/pasttinimarilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997449547"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/bem-me-quer-pizzaria-e-lanchonete/732",
@@ -1905,7 +3073,16 @@
       "links": [
         "https://www.instagram.com/pizzariabemmequer/",
         "https://www.facebook.com/pizzariabemmequer/?locale=pt_BR"
-      ]
+      ],
+      "description": "Pizzas de forno a lenha de sabores salgados e doces com opções de lanches populares e mesas em área externa.",
+      "website": "https://www.instagram.com/pizzariabemmequer/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434330788"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/donna-oliva-pizzaria/584",
@@ -1917,9 +3094,20 @@
       ],
       "address_raw": "Av. Sampaio Vidal, 160 – Centro – Marília SP – (14) 3432 4789",
       "phone": "1434324789",
-      "opening_hours": "De segunda a domingo das 18:00h a 00:00h www.donnaoliva.com.br –",
-      "service_notes": "Opções de serviço:",
-      "links": []
+      "opening_hours": "De segunda a domingo das 18:00h a 00:00h",
+      "service_notes": "Opções de serviço: Refeição no local · Para viagem.",
+      "links": [
+        "https://www.donnaoliva.com.br"
+      ],
+      "description": "As melhores pizzas de Marília, assadas em forno a lenha, com massa tradicional ou integral. Diversos sabores exclusivos.",
+      "website": "https://www.donnaoliva.com.br",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434324789"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pastelaria-9-de-julho/700",
@@ -1935,7 +3123,17 @@
       "links": [
         "https://www.instagram.com/pastelaria9dejulho/",
         "https://www.facebook.com/pastelarianovedejulho/?locale=pt_BR"
-      ]
+      ],
+      "opening_hours": "Segunda a sexta feira das 09:00 às 18:00 Sábado das 09:00 às 17:00",
+      "description": "",
+      "website": "https://www.instagram.com/pastelaria9dejulho/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434542201"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pastelaria-vitoria/701",
@@ -1948,7 +3146,15 @@
       "address_raw": "Rua. Nove de Julho, 1322 - Centro, Marília - SP, 17500-120.",
       "phone": "",
       "service_notes": "Opções de serviço: Refeição no local. Para viagem.",
-      "links": []
+      "links": [],
+      "opening_hours": "Segunda a sexta feira das 09:30 às 17:00 Sábado das 09:00 às 13:00",
+      "description": "",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/nosso-pastel/702",
@@ -1964,7 +3170,17 @@
       "links": [
         "https://www.instagram.com/reel/C_lLA1yxfRl/",
         "https://www.facebook.com/p/Nosso-Pastel-100054422982193/"
-      ]
+      ],
+      "opening_hours": "Segunda a sexta feira das 09:00 às 17:30 Sábado das 09:00 às 13:00",
+      "description": "",
+      "website": "https://www.instagram.com/reel/C_lLA1yxfRl/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434548440"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/taroco-pasteis/703",
@@ -1980,7 +3196,18 @@
       "links": [
         "https://www.facebook.com/tarocopasteis/?locale=pt_BR",
         "https://www.instagram.com/tarocopasteis/"
-      ]
+      ],
+      "opening_hours": "Segunda a sexta feira das 07:00 às 18:15 Sábado das 07:00 às 18:15",
+      "description": "",
+      "website": "https://www.facebook.com/tarocopasteis/?locale=pt_BR",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434547752",
+        "14996968087"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/caicara-pastelaria/704",
@@ -1993,7 +3220,17 @@
       "address_raw": "Rua. São Luiz, 622 - Centro, Marília - SP, 17501-410 – 014 3433-8255.",
       "phone": "1434338255",
       "service_notes": "Opções de serviço: Refeição no local. Para viagem.",
-      "links": []
+      "links": [],
+      "opening_hours": "Segunda a sexta feira das 10:30 às 18:00 Sábado das 10:00 às 13:00",
+      "description": "",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434338255"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/punta-cana-pastel-e-garapa/705",
@@ -2009,7 +3246,17 @@
       "links": [
         "https://www.instagram.com/puntacanapastelaria/",
         "https://www.facebook.com/puntacanapastelegarapa/"
-      ]
+      ],
+      "opening_hours": "Segunda a quarta feira das 11:00 às 23:00 Quinta feira e sexta das 11:00 às 00:00 Sábado 16:30 às 23:30",
+      "description": "",
+      "website": "https://www.instagram.com/puntacanapastelaria/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434139524"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pastelaria-da-lu/706",
@@ -2024,7 +3271,17 @@
       "service_notes": "Opções de serviço: Refeição no local. Para viagem e Delivery.",
       "links": [
         "https://www.instagram.com/pastelarialu/?hl=pt"
-      ]
+      ],
+      "opening_hours": "De terça feira a domingo das 18:00 às 23:30 Segunda feira FECHADO",
+      "description": "",
+      "website": "https://www.instagram.com/pastelarialu/?hl=pt",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433671707"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/da-1-pastel/707",
@@ -2034,11 +3291,25 @@
       "categories": [
         "Pastelarias"
       ],
-      "address_raw": "Av. República, 39 - Palmital, Marília - SP, 17510-418",
+      "address_raw": "Rua. Prudente de Morais, 231 - Centro, Marília - SP, 17500-140 – 014 99674-9138.",
       "phone": "14996749138",
       "service_notes": "Opções de serviço: Refeição no local. Para viagem e Delivery.",
       "links": [
         "https://www.instagram.com/daumpastel/"
+      ],
+      "opening_hours": "Segunda a sexta das 08:00 às 18:00 Sábado 08:00 às 13:00",
+      "description": "",
+      "website": "https://www.instagram.com/daumpastel/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996749138"
+      ],
+      "branch_addresses": [
+        "UNIDADE 1: Rua. Prudente de Morais, 231 - Centro, Marília - SP, 17500-140 – 014 99674-9138.",
+        "UNIDADE 2: Av. República, 39 - Palmital, Marília - SP, 17510-418",
+        "UNIDADE 3: Rua. Alvarenga Peixoto, 10 - Jardim Maria Izabel, Marília - SP, 17515-270"
       ]
     },
     {
@@ -2052,7 +3323,17 @@
       "address_raw": "Rua. São Luiz, 1010 - Centro, Marília - SP, 17500-002 – 014 3316-9381.",
       "phone": "1433169381",
       "service_notes": "Opções de serviço: Refeição no local.",
-      "links": []
+      "links": [],
+      "opening_hours": "Segunda a sexta das 08:00 às 18:00 Sábado 08:00 às 13:00",
+      "description": "",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433169381"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pastelaria-gourmet-tiradentes/709",
@@ -2067,8 +3348,19 @@
       "service_notes": "Opções de serviço: Refeição no local. Para viagem e Delivery.",
       "links": [
         "https://www.facebook.com/lanchonetetiradentes/",
-        "https://www.instagram.com/lanchonetetiradentes/"
-      ]
+        "https://www.instagram.com/lanchonetetiradentes/",
+        "http://www.facebook.com/lanchonetetiradentes/"
+      ],
+      "opening_hours": "Segunda a sábado das 10:00 às 20:00",
+      "description": "",
+      "website": "https://www.facebook.com/lanchonetetiradentes/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997372200"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/puro-sabor-pastelaria/710",
@@ -2084,7 +3376,17 @@
       "links": [
         "https://www.instagram.com/purosaborpastelaria/",
         "https://www.facebook.com/PastelariaPuroSabor/"
-      ]
+      ],
+      "opening_hours": "Terça a sábado das 18:30 às 23:00",
+      "description": "",
+      "website": "https://www.instagram.com/purosaborpastelaria/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996825076"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pastelaria-ki-mania/711",
@@ -2097,7 +3399,15 @@
       "address_raw": "Rua. São Luiz, 789 - Centro, Marília - SP, 17500-001",
       "phone": "",
       "service_notes": "Opções de serviço: Refeição no local.",
-      "links": []
+      "links": [],
+      "opening_hours": "Segunda a sexta das 09:00 às 18:00 Sábado 09:00 às 13:00",
+      "description": "",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pastelaria-salgados-saude/712",
@@ -2110,7 +3420,15 @@
       "address_raw": "Rua. Quatro de Abril, 280 - Centro, Marília - SP, 17500-010",
       "phone": "",
       "service_notes": "Opções de serviço: Refeição no local.",
-      "links": []
+      "links": [],
+      "opening_hours": "Segunda a sexta das 09:00 às 18:00 Sábado 09:00 às 13:00",
+      "description": "",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pastelaria-miyabara--ishiyama/694",
@@ -2126,7 +3444,17 @@
       "links": [
         "https://www.instagram.com/p/CY9CHwfs1k0/",
         "https://www.facebook.com/miyabararepublica/?locale=pt_BR"
-      ]
+      ],
+      "opening_hours": "Segunda a sexta feira das 11:00 às 19:00 Sábado das 09:00 às 16:00",
+      "description": "",
+      "website": "https://www.instagram.com/p/CY9CHwfs1k0/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434133679"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pastelaria-hirata/585",
@@ -2138,9 +3466,18 @@
       ],
       "address_raw": "R. Nove de Julho, 1458 - Centro, Marília - SP, 17500-060 - 014 3433-3119",
       "phone": "1434333119",
-      "opening_hours": "De segunda à sexta feira das 09:30 às 17:30 Sábado das sábado, 09:30 às 15:30",
+      "opening_hours": "De segunda à sexta feira das 09:30 às 17:30 Sábado das sábado, 09:30 às 15:30 Domingo das domingo, 08:30 às 11:30",
       "service_notes": "",
-      "links": []
+      "links": [],
+      "description": "Fundada em 1945, a tradicional Pastelaria Hirata fica localizada no antigo Mercado Municipal de Marília (atual Mercadão 9 de Julho), no interior paulista. O local seria mais uma lanchonete de centro, se não fosse por um item do seu cardápio que a tornou famosa dentro e até fora da cidade: o seu Pastel de Ovo.",
+      "website": "",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434333119"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/pecado-do-acai/866",
@@ -2156,9 +3493,17 @@
       "service_notes": "Opções de serviço: Retirada na porta. Entrega sem contato. Refeição no local.",
       "links": [
         "https://www.pecadodoacai.com.br/",
-        "https://www.pecadodoacai.com.br/",
         "https://pt-br.facebook.com/pecadodoacai/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.pecadodoacai.com.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996907473"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/chiquinho-sorvetes-marilia/867",
@@ -2175,7 +3520,16 @@
       "links": [
         "https://www.instagram.com/chiquinhosorvetes/",
         "https://www.facebook.com/chiquinhomarilia/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/chiquinhosorvetes/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14982270294"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/atacadao-de-sorvetes/868",
@@ -2191,7 +3545,16 @@
       "service_notes": "Opções de serviço: Retirada na porta. Entrega sem contato.",
       "links": [
         "https://www.instagram.com/atacadao.sorvete.marilia/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/atacadao.sorvete.marilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998127662"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/natuice-sorveteria-e-distribuidora-marilia/869",
@@ -2208,7 +3571,16 @@
       "links": [
         "https://www.instagram.com/sorvetesnatuiceoficial/",
         "https://www.facebook.com/natuice.marilia/?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/sorvetesnatuiceoficial/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14999009910"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/vellutine-gelato-artesanal/878",
@@ -2225,7 +3597,16 @@
       "links": [
         "https://www.instagram.com/vellutinegelatoartesanal/",
         "https://www.facebook.com/lumnigelatosartesanais/?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/vellutinegelatoartesanal/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996878724"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/gelateria-lunata/845",
@@ -2242,7 +3623,19 @@
       "links": [
         "https://www.instagram.com/gelaterialunata/",
         "https://www.facebook.com/gelaterialunata/?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/gelaterialunata/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434323306",
+        "1434322097",
+        "1434132580",
+        "1434541880"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/sorveteria-iglu/846",
@@ -2260,7 +3653,16 @@
         "https://sorvetesiglu.com.br/",
         "https://www.facebook.com/sorvetesiglumarilia/?locale=pt_BR",
         "https://www.instagram.com/sorvetesiglumarilia/"
-      ]
+      ],
+      "description": "",
+      "website": "https://sorvetesiglu.com.br/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14988118023"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/sorveteria-sonho-de-verao/847",
@@ -2277,7 +3679,17 @@
       "links": [
         "https://www.instagram.com/sorveteriasonhodeverao/",
         "https://www.facebook.com/sorveteriasonhodeveraomarilia/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/sorveteriasonhodeverao/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434548131",
+        "14996343856"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/sonata-gelateria/848",
@@ -2293,7 +3705,16 @@
       "service_notes": "Opções de serviço: Retirada na porta. Entrega sem contato. Refeição no local.",
       "links": [
         "https://so-nata-gelateria.ueniweb.com/"
-      ]
+      ],
+      "description": "",
+      "website": "https://so-nata-gelateria.ueniweb.com/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1434331306"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/madale-gelato-artesanal/849",
@@ -2310,7 +3731,16 @@
       "links": [
         "https://www.instagram.com/madalegelato.marilia/",
         "https://www.facebook.com/madalegelato.marilia/?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/madalegelato.marilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998068843"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/oggi-sorvetes/850",
@@ -2327,7 +3757,17 @@
       "links": [
         "https://www.facebook.com/oggisorvetesmarilia/",
         "https://www.instagram.com/oggisorvetesmarilia/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.facebook.com/oggisorvetesmarilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433164755",
+        "1433673769"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/the-best-acai---marilia/851",
@@ -2344,7 +3784,17 @@
       "links": [
         "https://www.instagram.com/thebestacaiofficial/",
         "https://www.facebook.com/thebestacaiofficial"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/thebestacaiofficial/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14998031236",
+        "14996988107"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/gygabon-marilia/852",
@@ -2361,7 +3811,20 @@
       "links": [
         "https://www.instagram.com/gygabon/",
         "https://www.facebook.com/sorvetesgygabon/?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/gygabon/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433061133",
+        "14999083344",
+        "1433163858",
+        "1434132028",
+        "1433164841"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/kanabara-acai/853",
@@ -2378,7 +3841,18 @@
       "links": [
         "https://www.instagram.com/kanabaramarilia/",
         "https://www.facebook.com/KanabaraAcai/about?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/kanabaramarilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14996362267",
+        "14996142133",
+        "14996957325"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/sorveteria-itapolitana/854",
@@ -2395,7 +3869,16 @@
       "links": [
         "https://www.instagram.com/sorveteriaitapolitana_marilia/",
         "https://www.facebook.com/sorveteriaitapolitanaa/?locale=pt_BR"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/sorveteriaitapolitana_marilia/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "1433163841"
+      ],
+      "branch_addresses": []
     },
     {
       "source_url": "https://turismo.marilia.sp.gov.br/turismo/sorvetes-matheusinho/855",
@@ -2412,7 +3895,16 @@
       "links": [
         "https://www.instagram.com/matheusinhosorvetes/",
         "https://www.facebook.com/matheusinhosorvetes/"
-      ]
+      ],
+      "description": "",
+      "website": "https://www.instagram.com/matheusinhosorvetes/",
+      "menu_url": "",
+      "email": "",
+      "whatsapp_url": "",
+      "phones": [
+        "14997642776"
+      ],
+      "branch_addresses": []
     }
   ]
 }

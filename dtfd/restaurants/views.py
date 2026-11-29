@@ -269,6 +269,13 @@ class RestaurantDetailView(RetrieveUpdateDestroyAPIView):
         instance = Restaurant.objects.prefetch_related(*DETAIL_PREFETCH).get(pk=self.get_object().pk)
         return Response(RestaurantReadSerializer(instance, context=self.get_serializer_context()).data)
 
+    @transaction.atomic
+    def perform_update(self, serializer):
+        restaurant = serializer.save()
+        if self.request.user.is_staff and restaurant.owner_id is None:
+            from .catalog.revisions import mark_reviewed
+            mark_reviewed(restaurant)
+
     def perform_destroy(self, instance):
         instance.deleted_at = timezone.now()
         instance.save(update_fields=["deleted_at"])
@@ -398,9 +405,12 @@ class ImageListCreateView(ListCreateAPIView):
     def get_queryset(self):
         return RestaurantImage.objects.filter(restaurant_id=self.kwargs["restaurant_pk"])
 
+    @transaction.atomic
     def perform_create(self, serializer):
         restaurant = get_object_or_404(Restaurant, pk=self.kwargs["restaurant_pk"])
         serializer.save(restaurant=restaurant)
+        from .catalog.revisions import mark_admin_revision
+        mark_admin_revision(self.request.user, restaurant)
 
 
 class ImageDetailView(RetrieveUpdateDestroyAPIView):
@@ -410,9 +420,15 @@ class ImageDetailView(RetrieveUpdateDestroyAPIView):
     def get_queryset(self):
         return RestaurantImage.objects.filter(restaurant_id=self.kwargs["restaurant_pk"])
 
+    @transaction.atomic
     def perform_destroy(self, instance):
         instance.deleted_at = timezone.now()
         instance.save(update_fields=["deleted_at"])
+        Restaurant.objects.filter(pk=instance.restaurant_id, cover_image=instance.url).update(
+            cover_image='', updated_at=instance.deleted_at)
+        if self.request.user.is_staff and instance.restaurant.owner_id is None:
+            from .catalog.revisions import mark_reviewed
+            mark_reviewed(instance.restaurant)
 
 
 # ---------------------------------------------------------------------------
@@ -425,11 +441,14 @@ class BusinessHourListCreateView(ListCreateAPIView):
     def get_queryset(self):
         return BusinessHour.objects.filter(restaurant_id=self.kwargs["restaurant_pk"])
 
+    @transaction.atomic
     def perform_create(self, serializer):
         restaurant = get_object_or_404(Restaurant, pk=self.kwargs["restaurant_pk"])
         day = serializer.validated_data["day_week"]
         if BusinessHour.objects.filter(restaurant=restaurant, day_week=day).exists():
             raise ValidationError({"day_week": "Já existe horário para este dia."})
+        from .catalog.revisions import mark_admin_revision
+        mark_admin_revision(self.request.user, restaurant)
         # a UniqueConstraint (restaurant, day_week) inclui linhas soft-deleted:
         # recriar um dia removido reaproveita a linha em vez de dar IntegrityError
         removed = BusinessHour.all_objects.filter(
@@ -449,9 +468,18 @@ class BusinessHourDetailView(RetrieveUpdateDestroyAPIView):
     def get_queryset(self):
         return BusinessHour.objects.filter(restaurant_id=self.kwargs["restaurant_pk"])
 
+    @transaction.atomic
+    def perform_update(self, serializer):
+        instance = serializer.save()
+        from .catalog.revisions import mark_admin_revision
+        mark_admin_revision(self.request.user, instance.restaurant)
+
+    @transaction.atomic
     def perform_destroy(self, instance):
         instance.deleted_at = timezone.now()
         instance.save(update_fields=["deleted_at"])
+        from .catalog.revisions import mark_admin_revision
+        mark_admin_revision(self.request.user, instance.restaurant)
 
 
 # ---------------------------------------------------------------------------

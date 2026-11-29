@@ -1,0 +1,26 @@
+{
+  "reviewed_at": "2026-11-29T00:00:00Z",
+  "links": [
+    {
+      "osm_external_id": "way/1324876417",
+      "expected_name": "Daruma Temak & Rolls",
+      "expected_description": "Restaurante em Marília, no bairro Jardim Maria Izabel. Cozinha: Japonesa.",
+      "tourism_source_id": "558",
+      "evidence": "Mesmo estabelecimento na Rua Pedro Pretti/Preti, número 6, Jardim Maria Izabel. Site oficial também coincide com o endereço publicado pelo Turismo."
+    },
+    {
+      "osm_external_id": "node/6577688609",
+      "expected_name": "Punta Cana - Pastel e Garapa",
+      "expected_description": "Restaurante em Marília.",
+      "tourism_source_id": "705",
+      "evidence": "Mesmo nome e número 151 na Avenida Presidente Roosvelt/Roosevelt. A imagem publicada pelo Turismo identifica Punta Cana e o endereço 151 em Marília."
+    },
+    {
+      "osm_external_id": "way/1085865974",
+      "expected_name": "Tori Sushi",
+      "expected_description": "Restaurante em Marília. Cozinha: Japonesa.",
+      "website_source_id": "tori-marilia",
+      "evidence": "Cardápio oficial e contato do próprio estabelecimento identificam Tori Sushi Delivery - Marília, Avenida Rio Branco 38, a mesma rua e número do cadastro OSM. Produtos, preços e foto conferidos na página pública em 29/11/2026."
+    }
+  ]
+}
