@@ -14,6 +14,17 @@ from .revisions import manually_reviewed, source_data
 HOST = 'turismo.marilia.sp.gov.br'
 
 
+def imported_summary(text):
+    """Reconhece somente os textos genéricos produzidos pelas cargas anteriores."""
+    headings = {'Restaurante', 'Lanchonete', 'Cafeteria', 'Bar', 'Pub', 'Sorveteria', 'Praça de alimentação',
+                'Churrascaria', 'Restaurantes gourmet', 'Hamburgueria', 'Cafeterias', 'Restaurantes mexicanos',
+                'Restaurantes orientais', 'Gastronomia e entretenimento', 'Restaurantes rurais', 'Pizzarias',
+                'Pastelarias', 'Gelateria e açaí'}
+    heading, separator, tail = text.partition(' em Marília')
+    return bool(separator and all(part in headings for part in heading.split(', '))
+                and re.fullmatch(r'(?:, no bairro [^.]+)?\.(?: No bairro [^.]+\.| Cozinha: [^.]+\.)?', tail))
+
+
 def identity(value):
     return re.sub(r'[^a-z0-9]', '', ''.join(c for c in unicodedata.normalize('NFKD', value.lower()) if not unicodedata.combining(c)))
 
@@ -120,7 +131,7 @@ def upsert(record, fetched_at):
         restaurant.ambients.add(*Ambient.objects.filter(name__in=ambient_names).exclude(pk__in=restaurant.ambients.all())[:remaining])
         restaurant.phone = restaurant.phone or record.get('phone', '')
         generated_description = ', '.join(categories) + ' em Marília.' + (f" No bairro {parts['neighborhood']}." if parts['neighborhood'] else '')
-        if not restaurant.description or restaurant.description == generated_description:
+        if not restaurant.description or imported_summary(restaurant.description):
             restaurant.description = record.get('description') or generated_description
         from .osm import safe_website
         for field in ('website', 'menu_url'):

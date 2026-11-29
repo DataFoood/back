@@ -121,6 +121,15 @@ class ReviewedPhotoTest(TestCase):
 
 
 class TourismDetailTest(TestCase):
+    def test_published_description_replaces_old_generated_text_after_sources_match(self):
+        restaurant = Restaurant.objects.create(name='Teste', slug='legacy-summary', origin='osm', phone='1433334444',
+                                               description='Restaurante em Marília, no bairro Centro. Cozinha: Japonesa.')
+        record = {'source_id': '123', 'source_url': 'https://turismo.marilia.sp.gov.br/turismo/teste/123',
+                  'name': 'Teste', 'image_url': '', 'phone': '1433334444', 'description': 'Cardápio japonês publicado pelo estabelecimento.'}
+        tourism.upsert(record, timezone.now())
+        restaurant.refresh_from_db()
+        self.assertEqual(record['description'], restaurant.description)
+
     def test_admin_revision_survives_future_osm_imports(self):
         record = normalize({'type': 'node', 'id': 923, 'lat': -22.21, 'lon': -49.95,
                             'tags': {'name': 'Nome OSM', 'amenity': 'restaurant', 'phone': '1433334444'}})
