@@ -173,3 +173,6 @@ A implementação incremental de catálogo OpenStreetMap de Marília, busca por
 proximidade, recuperação de envios, BI e operação está descrita em
 [docs/implementation-status.md](docs/implementation-status.md). A página distingue
 código entregue, testes locais e pré-requisitos para um piloto com dados reais.
+
+Para completar fotos ausentes, consulte
+[os scripts de busca e importação de imagens](docs/fill-missing-photos.md).
