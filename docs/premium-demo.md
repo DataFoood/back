@@ -1,5 +1,41 @@
 # Cupom premium da apresentação
 
+## Pagamento simulado por conta
+
+O link **Perfil → Meus dados → Conhecer o PRO e simular pagamento** abre `/pro`.
+Escolher Pix ou cartão fictício e concluir a simulação emite um cupom para a
+própria conta; não ativa o plano automaticamente. O usuário pode copiar o código
+ou usar **Ativar meu PRO**. Não há gateway, cobrança, assinatura recorrente ou
+coleta de dados de cartão/Pix. O total da demonstração é R$ 0,00.
+
+Para habilitar, adicionar `PREMIUM_DEMO_CHECKOUT_ENABLED=True` ao `.env.prod`
+e reconstruir/recriar os serviços. O padrão é desativado. Sem migração nova:
+
+```bash
+cd /home/ubuntu/backend
+git switch main && git pull --ff-only origin main
+nano .env.prod
+dc() { sudo docker compose -f docker-compose.prod.yml --env-file .env.prod "$@"; }
+dc build web worker beat && dc up -d --no-deps --wait web worker beat
+```
+
+Publicar o backend antes do frontend pela Vercel. Preservar as demais variáveis,
+incluindo `CHAT_CATALOG_MODE=True` no ambiente que já utiliza esse fluxo.
+
+`GET /api/users/premium/demo-checkout/` exige login e informa `enabled`.
+`POST` na mesma rota recebe `{"method":"pix"}` ou `{"method":"card"}` e retorna
+`code`, `expires_at` e `simulated: true`. O cupom usa assinatura com timestamp,
+salt próprio, validade de 24 horas e vínculo ao ID autenticado. Cabe no campo
+de 80 caracteres existente e é enviado com `Cache-Control: no-store`.
+Emissão e resgate continuam com limite de 10 requisições/minuto por conta.
+
+Desabilitar a flag impede nova emissão e resgate desses cupons; planos já
+concedidos permanecem. Os cupons simulados não exigem configurar o hash global.
+O resgate usa `/premium/redeem/`, não concede privilégios nem consentimento,
+e repetir não duplica ou reduz o plano.
+
+## Cupom global configurado por hash
+
 O resgate é feito em **Perfil → Meus dados → Cupom premium**. O código não tem
 limite total de usos nem prazo automático de expiração: pode ser usado por
 diversas contas, e repetir na mesma conta é idempotente. Cada conta fica com
@@ -12,7 +48,7 @@ Para usar preferências no chat, a pessoa precisa autorizar a personalização e
 ## Configuração
 
 O backend recebe somente o SHA-256 do código em `PREMIUM_TEST_COUPON_SHA256`.
-Vazio desativa novos resgates; retirar o hash não remove premium já concedido.
+Vazio desativa resgates do cupom global; retirar o hash não remove premium já concedido.
 O código real não é versionado nem incluído no frontend.
 
 No terminal Linux, gerar o hash de um código sem colocar o código no histórico:

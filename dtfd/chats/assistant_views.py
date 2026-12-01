@@ -16,7 +16,7 @@ from .recommendations import (
     MAX_RECOMMENDATIONS, AssistantTurn, SelectionFilters, compose_reply, conversation_guidance,
     interpret_turn, personal_context, personal_discovery, select_restaurants, selection_reply, taxonomy_choices,
 )
-from .serializers import ChatConversationSerializer
+from .serializers import ChatConversationSerializer, ChatRestaurantCardSerializer
 from .views import KEEP
 
 
@@ -108,7 +108,7 @@ class ChatRecommendationsView(APIView):
     permission_classes = [IsAuthenticated]
 
     @extend_schema(responses=inline_serializer("ChatRecommendations", {
-        "count": serializers.IntegerField(), "results": RestaurantCardSerializer(many=True),
+        "count": serializers.IntegerField(), "results": ChatRestaurantCardSerializer(many=True),
     }))
     def get(self, request, pk, message_index):
         if settings.CHAT_CATALOG_MODE:
@@ -121,8 +121,12 @@ class ChatRecommendationsView(APIView):
         if not isinstance(ids, list) or len(ids) > MAX_RECOMMENDATIONS or any(isinstance(pk, bool) or not isinstance(pk, int) or pk <= 0 for pk in ids):
             return Response({"detail": "Seleção não encontrada nesta mensagem."}, status=status.HTTP_404_NOT_FOUND)
         ids = list(dict.fromkeys(ids))
-        restaurants = list(public_catalog().filter(pk__in=ids).prefetch_related(*CARD_PREFETCH))
+        from promotions.selectors import filter_promotions
+        from .services import promotion_cards
+        filters = content.get('filters') if isinstance(content.get('filters'), dict) else {}
+        catalog = filter_promotions(public_catalog(), filters.get('has_promotion'))
+        restaurants = list(catalog.filter(pk__in=ids).prefetch_related(*CARD_PREFETCH))
         by_id = {restaurant.pk: restaurant for restaurant in restaurants}
         context = {"request": request, "favorited_ids": favorited_ids(request, restaurants)}
-        cards = RestaurantCardSerializer([by_id[pk] for pk in ids if pk in by_id], many=True, context=context).data
+        cards = promotion_cards([by_id[pk] for pk in ids if pk in by_id], context)
         return Response({"count": len(cards), "results": cards})

@@ -16,6 +16,8 @@ from django.db.models import Q
 from restaurants.models import Ambient, Cuisine, PriceRange
 from restaurants.serializers import CARD_PREFETCH, RestaurantCardSerializer
 from restaurants.views import public_catalog
+from promotions.selectors import active_promotions, filter_promotions
+from .promotion_filters import PROMOTION_TERM, promotion_request
 
 logger = logging.getLogger(__name__)
 
@@ -53,8 +55,9 @@ def previous_filters(messages):
                 for key in ('cuisine', 'ambient', 'price_range', 'budget'):
                     if type(filters.get(key)) is int and filters[key] > 0:
                         safe[key] = filters[key]
-                if isinstance(filters.get('delivery'), bool):
-                    safe['delivery'] = filters['delivery']
+                for key in ('delivery', 'has_promotion'):
+                    if isinstance(filters.get(key), bool):
+                        safe[key] = filters[key]
                 if isinstance(filters.get('excluded_cuisines'), list):
                     safe['excluded_cuisines'] = [pk for pk in filters['excluded_cuisines'] if type(pk) is int and pk > 0][:50]
                 return safe
@@ -67,6 +70,13 @@ def interpret(query, prior, catalog):
     if any(word in text for word in ('recomecar', 'limpar filtros', 'comecar de novo', 'outra busca')):
         filters = {}
     recognized = False
+    promotion_recognized, promotion = promotion_request(text)
+    if promotion_recognized:
+        if promotion is None:
+            filters.pop('has_promotion', None)
+        else:
+            filters['has_promotion'] = promotion
+        recognized = True
     for key, model in (('cuisine', Cuisine), ('ambient', Ambient)):
         for tag in model.objects.all():
             name = folded(tag.name)
@@ -117,7 +127,7 @@ def interpret(query, prior, catalog):
     city_request = re.search(r'\bem\s+([a-z ]+?)(?:\s+(?:com|para|que|e |ate|hoje)\b|[,.;!?]|$)', text)
     if city_request and not any(folded(city or '') in text for city in cities if city):
         candidate = city_request.group(1).strip()
-        if candidate and not candidate.startswith(('um ', 'uma ', 'familia', 'conta', 'casa', 'qualquer ', 'grupo', 'lugar', 'ambiente', 'torno ', 'duvida', 'mente')):
+        if candidate and not re.search(PROMOTION_TERM, candidate) and not candidate.startswith(('um ', 'uma ', 'familia', 'conta', 'casa', 'qualquer ', 'grupo', 'lugar', 'ambiente', 'torno ', 'duvida', 'mente')):
             filters['city'] = candidate.title()
             recognized = True
     return filters, recognized
@@ -170,7 +180,7 @@ def apply_filters(catalog, filters):
     if type(budget) is int:
         # Valor só é garantido quando existe prato cadastrado dentro do teto.
         qs = qs.filter(items__price__lte=budget, items__deleted_at__isnull=True)
-    return qs.distinct()
+    return filter_promotions(qs, filters.get('has_promotion')).distinct()
 
 
 def respond(user, query, messages, request):
@@ -244,6 +254,8 @@ def respond(user, query, messages, request):
                 break
         candidates.sort(key=lambda restaurant: (restaurant.pk in previous_preview, restaurant.pk in previous_ids, -preference(restaurant) if personalized else 0))
     selected = candidates[:50]
+    from django.db.models import Prefetch, prefetch_related_objects
+    prefetch_related_objects(selected, Prefetch('promotions', queryset=active_promotions().order_by('-sent_at', '-id'), to_attr='chat_promotions'))
     if personalized:
         personalized = any(preference(restaurant) > 0 for restaurant in selected)
     labels = []
@@ -258,11 +270,15 @@ def respond(user, query, messages, request):
         labels.append(str(filters['text']))
     if filters.get('delivery'):
         labels.append('com delivery cadastrado')
+    if filters.get('has_promotion') is True:
+        labels.append('com promoção ativa')
     if filters.get('budget'):
         labels.append(f"com prato cadastrado até R$ {filters['budget']}")
     context = ', '.join(labels)
     if selected:
         answer = f'Que tal {selected[0].name} desta vez?' if surprise else f'Eu começaria por {selected[0].name}.'
+        if filters.get('has_promotion') is True and selected[0].chat_promotions:
+            answer += ' A promoção ativa é: ' + selected[0].chat_promotions[0].title + '.'
         if surprise:
             answer += ' Dê uma olhada nessa opção e me conte o que achou.'
         elif not filters.get('ambient'):
@@ -291,7 +307,7 @@ def respond(user, query, messages, request):
             if surprise and prior:
                 answer += ' Mantive os filtros anteriores ao variar as opções.'
     favorites = set(user.favorites.filter(restaurant_id__in=[r.pk for r in selected]).values_list('restaurant_id', flat=True))
-    previews = RestaurantCardSerializer(selected[:3], many=True, context={'request': request, 'favorited_ids': favorites}).data
+    previews = promotion_cards(selected[:3], {'request': request, 'favorited_ids': favorites})
     return {
         'kind': 'results', 'answer': answer, 'filters': filters, 'results': [{'restaurant': card, 'score': 0, 'match': None} for card in previews],
         'recommendation_ids': [r.pk for r in selected], 'count': len(selected), 'total_count': total, 'limited': total > 50,
@@ -304,3 +320,14 @@ def respond(user, query, messages, request):
 
 def normalized_thanks(query):
     return bool(re.search(r'\b(?:obrigad[oa]|valeu|brigad[oa])\b', folded(query)))
+
+
+def promotion_cards(restaurants, context):
+    from django.db.models import Prefetch, prefetch_related_objects
+    from promotions.serializers import PublicPromotionSerializer
+    restaurants = list(restaurants)
+    prefetch_related_objects(restaurants, Prefetch('promotions', queryset=active_promotions().order_by('-sent_at', '-id'), to_attr='chat_promotions'))
+    cards = RestaurantCardSerializer(restaurants, many=True, context=context).data
+    for restaurant, card in zip(restaurants, cards):
+        card['active_promotions'] = PublicPromotionSerializer(restaurant.chat_promotions[:3], many=True).data
+    return cards

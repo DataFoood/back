@@ -227,6 +227,7 @@ CONVERSATION_MODEL = os.environ.get("CONVERSATION_MODEL", "")
 CHAT_GENERATION_ENABLED = os.environ.get("CHAT_GENERATION_ENABLED", "False") == "True"
 CHAT_MODEL = os.environ.get("CHAT_MODEL", "qwen3:0.6b")
 PREMIUM_TEST_COUPON_SHA256 = os.environ.get("PREMIUM_TEST_COUPON_SHA256", "").strip().lower()
+PREMIUM_DEMO_CHECKOUT_ENABLED = os.environ.get('PREMIUM_DEMO_CHECKOUT_ENABLED', 'False') == 'True'
 EMBEDDING_MODEL = os.environ.get("EMBEDDING_MODEL", "nomic-embed-text")
 EMBEDDING_DIM = int(os.environ.get("EMBEDDING_DIM", "768"))
 EMBEDDING_KEEP_ALIVE = os.environ.get("EMBEDDING_KEEP_ALIVE", "5m")

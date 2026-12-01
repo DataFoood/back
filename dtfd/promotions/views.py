@@ -154,16 +154,8 @@ class ActivePromotionsView(ListAPIView):
     permission_classes = [AllowAny]
 
     def get_queryset(self):
-        today = timezone.localdate()
-        return (
-            Promotion.objects.filter(
-                restaurant_id=self.kwargs["restaurant_pk"],
-                restaurant__deleted_at__isnull=True,
-                status__in=[Promotion.Status.SENT, Promotion.Status.PARTIAL],
-            )
-            .filter(Q(valid_until__isnull=True) | Q(valid_until__gte=today))
-            .order_by("-sent_at", "-id")
-        )
+        from .selectors import active_promotions
+        return active_promotions().filter(restaurant_id=self.kwargs['restaurant_pk']).order_by('-sent_at', '-id')
 
 
 # ---------------------------------------------------------------------------

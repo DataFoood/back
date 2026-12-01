@@ -22,6 +22,7 @@ class SelectionFilters(BaseModel):
     ambient: int | None = Field(default=None, gt=0)
     price_range: int | None = Field(default=None, gt=0)
     delivery: bool | None = None
+    has_promotion: bool | None = None
 
 
 class AssistantTurn(BaseModel):
@@ -29,7 +30,7 @@ class AssistantTurn(BaseModel):
     reply: str = Field(min_length=1, max_length=500)
     ready: bool
     filters: SelectionFilters
-    remove_filters: list[Literal["city", "text", "cuisine", "ambient", "price_range", "delivery"]] = Field(default_factory=list, max_length=6)
+    remove_filters: list[Literal["city", "text", "cuisine", "ambient", "price_range", "delivery", "has_promotion"]] = Field(default_factory=list, max_length=7)
 
 
 def taxonomy_choices():
@@ -188,6 +189,13 @@ def interpret_turn(query, previous_filters, choices):
     delivery = re.search(r"\b(?:delivery|entrega)\b", text)
     if delivery:
         patch["delivery"] = not bool(re.search(r"(?:sem|nao (?:precisa|preciso)(?: de| ter)?) $", text[:delivery.start()]))
+    from .promotion_filters import promotion_request
+    recognized_promotion, promotion = promotion_request(text)
+    if recognized_promotion:
+        if promotion is None:
+            removed.append('has_promotion')
+        else:
+            patch['has_promotion'] = promotion
     ready = bool(patch or removed) or bool(previous_filters and text in ("sim", "pode mostrar", "ver recomendacoes", "mostrar opcoes"))
     reply = "Boa! Vou procurar lugares que combinam com esse pedido." if ready else clarification_reply(query, previous_filters, choices)
     return AssistantTurn(reply=reply, ready=ready, filters=patch, remove_filters=removed)
@@ -195,7 +203,7 @@ def interpret_turn(query, previous_filters, choices):
 
 def compose_reply(query, messages, filters, choices, profile, ids):
     labels = {}
-    field_names = {"city": "cidade", "text": "nome", "cuisine": "cozinha", "ambient": "ambiente", "price_range": "preco", "delivery": "delivery"}
+    field_names = {"city": "cidade", "text": "nome", "cuisine": "cozinha", "ambient": "ambiente", "price_range": "preco", "delivery": "delivery", "has_promotion": "com_promocao_ativa"}
     for key, value in filters.items():
         label = next((row["name"] for row in choices.get(key, []) if row.get("id") == value), value)
         labels[field_names[key]] = label[:80] if isinstance(label, str) else label
@@ -204,6 +212,9 @@ def compose_reply(query, messages, filters, choices, profile, ids):
                       "ambientes": [tag.name[:24] for tag in row.ambients.all()[:2]]} for row in rows}
     # Ausência de tags não descreve o ambiente físico ou o cardápio do local.
     by_id = {pk: {key: value for key, value in row.items() if value} for pk, row in by_id.items()}
+    from promotions.selectors import active_promotions
+    for offer in active_promotions().filter(restaurant_id__in=by_id).order_by('-sent_at', '-id'):
+        by_id[offer.restaurant_id].setdefault('promocao_ativa', offer.title[:100])
     context = {"pedido": query[:160], "busca": labels, "restaurantes": [by_id[pk] for pk in ids[:2] if pk in by_id]}
     if profile:
         context["preferencias"] = [row["name"][:40] for key in ("cuisine", "ambient", "price_range") for row in profile.get(key, [])[:1]]
@@ -236,6 +247,8 @@ def compose_reply(query, messages, filters, choices, profile, ids):
 
 def select_restaurants(filters, profile):
     qs = public_catalog()
+    from promotions.selectors import filter_promotions
+    qs = filter_promotions(qs, filters.get('has_promotion'))
     if filters.get("city"):
         qs = qs.filter(addresses__city__iexact=filters["city"].strip(), addresses__deleted_at__isnull=True)
     if filters.get("text"):
