@@ -12,7 +12,7 @@ from rest_framework.views import APIView
 from restaurants.serializers import RestaurantCardSerializer
 
 from .models import ChatConversation
-from .serializers import ChatConversationSerializer, MAX_BYTES, MAX_MESSAGES
+from .serializers import ChatConversationSerializer, ChatRestaurantCardSerializer, MAX_BYTES, MAX_MESSAGES
 from .views import KEEP
 
 
@@ -67,7 +67,7 @@ class ChatRespondView(APIView):
 class ChatRecommendationsView(APIView):
     permission_classes = [IsAuthenticated]
 
-    @extend_schema(responses=inline_serializer('ChatRecommendations', {'results': RestaurantCardSerializer(many=True)}))
+    @extend_schema(responses=inline_serializer('CatalogChatRecommendations', {'results': ChatRestaurantCardSerializer(many=True)}))
     def get(self, request, pk, message_index):
         from restaurants.serializers import CARD_PREFETCH, RestaurantCardSerializer
         from restaurants.views import public_catalog
@@ -85,8 +85,10 @@ class ChatRecommendationsView(APIView):
         if not isinstance(ids, list):
             ids = []
         ids = list(dict.fromkeys(pk for pk in ids if type(pk) is int))[:50]
-        by_id = {r.pk: r for r in public_catalog().filter(pk__in=ids).prefetch_related(*CARD_PREFETCH)}
+        from .services import previous_filters, promotion_cards
+        from promotions.selectors import filter_promotions
+        catalog = filter_promotions(public_catalog(), previous_filters([message]).get('has_promotion'))
+        by_id = {r.pk: r for r in catalog.filter(pk__in=ids).prefetch_related(*CARD_PREFETCH)}
         favorites = set(request.user.favorites.filter(restaurant_id__in=ids).values_list('restaurant_id', flat=True))
-        cards = RestaurantCardSerializer([by_id[pk] for pk in ids if pk in by_id], many=True,
-                                        context={'request': request, 'favorited_ids': favorites}).data
+        cards = promotion_cards([by_id[pk] for pk in ids if pk in by_id], {'request': request, 'favorited_ids': favorites})
         return Response({'count': len(cards), 'results': cards})

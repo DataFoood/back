@@ -1,5 +1,23 @@
 # Assistente de descoberta
 
+## Pedidos por promoção
+
+“Promoção”, “oferta” e “desconto” acrescentam `has_promotion=true` aos filtros
+da conversa. Cidade, cozinha, orçamento e delivery continuam sendo respeitados.
+“Não precisa ter promoção” remove somente esse requisito; “sem promoção”
+seleciona locais sem oferta ativa. “Limpar filtros” reinicia a consulta.
+
+A seleção compartilha a regra da vitrine pública: status `sent` ou `partial`,
+validade ausente ou incluindo a data local atual, promoção/restaurante ativos.
+Rascunhos, agendadas, expiradas e removidas não aparecem como ofertas. Não
+confunde preço econômico com desconto nem inventa promoções quando não há dados.
+
+Prévias e cards retornam `active_promotions` com até três ofertas públicas por
+restaurante. A geração recebe o título/descrição/validade cadastrados de até
+dois candidatos, mantendo o mesmo modelo/contexto. A abertura de uma seleção
+salva verifica novamente o requisito para não recomendar uma oferta vencida.
+O filtro também funciona no fluxo conversacional anterior, sem catálogo.
+
 O chat conversa antes de mostrar os cards. Cada mensagem pode refinar ou retirar
 filtros; o botão **Ver recomendações (N)** abre a seleção em tela cheia. Fechar ou
 pressionar Escape mantém o rascunho e o progresso enquanto a conversa permanece

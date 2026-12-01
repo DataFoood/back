@@ -2,6 +2,12 @@
 
 Registro cronológico (append-only). Mais recente no topo.
 
+## 2026-11-30 — pagamento fictício e descoberta de ofertas
+- Emissão de cupom PRO por simulação explícita, assinada e vinculada à conta,
+  com validade de 24 horas e flag desativada por padrão. Ver [[premium-demo]].
+- Filtro de promoções no chat compartilha validade/status da vitrine pública,
+  mantém refinamentos e revalida a seleção ao abrir. Ver [[conversation]].
+
 ## 2026-11-30 — scripts para completar fotos ausentes
 - Busca de imagens nos sites/cardápios já vinculados, com consulta do perfil
   público WhatsMenu quando nome e endereço confirmam a unidade.

@@ -61,6 +61,10 @@ def write_reply(query, messages, filters, restaurants, profile, *, require_choic
         row = {'nome': restaurant.name[:80]}
         if restaurant.description:
             row['descricao'] = restaurant.description[:100]
+        offers = getattr(restaurant, 'chat_promotions', [])
+        if offers:
+            row['promocao_ativa'] = {'titulo': offers[0].title[:100], 'descricao': offers[0].message[:100],
+                                    'validade': str(offers[0].valid_until or 'sem data informada')}
         for key, relation in (('cozinha', 'cuisines'), ('ambiente', 'ambients'), ('preco', 'price_ranges')):
             names = [tag.name[:40] for tag in getattr(restaurant, relation).all()][:1]
             if names:
@@ -111,6 +115,8 @@ def write_reply(query, messages, filters, restaurants, profile, *, require_choic
            for row in messages[-4:] if isinstance(row.get('content'), dict)):
         return None
     if restaurants and re.search(r'nao (?:ha|encontrei|existem|temos) (?:nenhum |nenhuma )?(?:restaurantes|opcoes|locais)', text):
+        return None
+    if filters.get('has_promotion') is True and not re.search(r'\b(?:promoc\w*|oferta\w*|desconto\w*)\b', text):
         return None
     if filters.get('city') and re.search(r'(?:qual|que) cidade|onde voce (?:esta|mora)', text):
         return None

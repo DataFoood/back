@@ -1,11 +1,20 @@
 import json
 
 from rest_framework import serializers
+from restaurants.serializers import RestaurantCardSerializer
+from promotions.serializers import PublicPromotionSerializer
 
 from .models import ChatConversation
 
 MAX_MESSAGES = 200
 MAX_BYTES = 256 * 1024  # resultados trazem os cards; limite contra abuso
+
+
+class ChatRestaurantCardSerializer(RestaurantCardSerializer):
+    active_promotions = PublicPromotionSerializer(source='chat_promotions', many=True, read_only=True)
+
+    class Meta(RestaurantCardSerializer.Meta):
+        fields = [*RestaurantCardSerializer.Meta.fields, 'active_promotions']
 
 
 class ChatSummarySerializer(serializers.ModelSerializer):
