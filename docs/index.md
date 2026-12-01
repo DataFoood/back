@@ -13,6 +13,7 @@ com busca semântica (RAG).
 - [[deploy]] — colocar em produção (compose prod + Caddy/HTTPS).
 - [[promotions]] — promoções por Telegram, e-mail e WhatsApp.
 - [[weekend-infra]] — quando e como contratar infra só no fim de semana.
+- [[fill-missing-photos]] — buscar e importar fotos somente para cadastros sem imagem.
 
 ## Contrato da API
 - [../API_MAP.md](../API_MAP.md) — mapa narrativo de rotas + acesso.

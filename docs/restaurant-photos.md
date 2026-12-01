@@ -1,5 +1,9 @@
 # Fotos reais no catálogo
 
+Para procurar imagens nos sites cadastrados ou importar novas associações de
+fotos por arquivo, consulte [[fill-missing-photos]].
+Os comandos trabalham somente nas lacunas, com prévia e relatório por restaurante.
+
 ## Gestão e atualização — 29/11/2026
 
 O admin pode entrar em **Administração → Restaurantes → Somente sem foto →

@@ -2,6 +2,14 @@
 
 Registro cronológico (append-only). Mais recente no topo.
 
+## 2026-11-30 — scripts para completar fotos ausentes
+- Busca de imagens nos sites/cardápios já vinculados, com consulta do perfil
+  público WhatsMenu quando nome e endereço confirmam a unidade.
+- Exportação/importação JSON por arquivo ou stdin/stdout; prévia, relatório,
+  validação HTTP da imagem e proteção de fotos existentes/donos/revisões.
+- Foto de produto da Rainha da Pururuca confirmada no cardápio público durante
+  ensaio local. Demais lacunas dependem de fontes confirmadas. Ver [[fill-missing-photos]].
+
 ## 2026-11-29 — dados públicos, fotos revisadas e edição administrativa
 - Reconsulta dos 152 cadastros turísticos: descrições, sites/redes, cardápios,
   horários completos, serviços e contatos/unidades adicionais.
