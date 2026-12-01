@@ -1,6 +1,64 @@
 # Catálogo público de Marília
 
-Snapshots consultados em 28/11/2026. Dados reais de fontes públicas, sem contas
+## Revisão de 29/11/2026
+
+As 152 páginas do diretório foram reconsultadas para aproveitar descrições,
+sites/redes oficiais, cardápios, contatos, serviços, horários completos e
+endereços de unidades. O coletor conserva horários em texto quando a semana
+não pode ser estruturada com segurança. Não deduz WhatsApp de um telefone.
+
+`marilia-photo-links.json` registra associações manuais por ID OSM e evidência
+de identidade: Daruma e Punta Cana têm o mesmo número e rua com diferenças
+de grafia. Tori Sushi foi conferido no cardápio e contato oficiais, na Avenida
+Rio Branco, 38; `marilia-websites.json` conserva os dados publicados e três
+pratos com preço. A foto é de um produto desse cardápio, com crédito específico.
+Os registros não são fundidos e uma filial diferente não recebe a foto por
+ter nome parecido.
+
+Em banco local vazio, duas cargas resultaram nos mesmos **194 cadastros**:
+
+| Informação disponível | Antes | Depois |
+| --- | ---: | ---: |
+| Foto | 151 | 154 |
+| Telefone | 149 | 152 |
+| Site ou rede oficial | 4 | 137 |
+| Link de cardápio | 1 | 15 |
+| E-mail | 1 | 2 |
+| Horários publicados/estruturados | 128 | 155 |
+| Endereço com rua e número | 153 | 153 |
+| Cozinha | 78 | 95 |
+| Ambiente | 27 | 47 |
+
+São dados de fontes públicas, com a data de consulta registrada; não são uma
+certificação de funcionamento atual. Ainda há **40 cadastros sem foto
+confirmada** e outras lacunas. `marilia-completeness.csv` lista todos os
+restaurantes, campos pendentes e fontes para revisão. Não foram inventados
+e-mails, contatos, CNPJs, fotos de fachada ou preços para fechar os campos.
+Na VPS, a contagem depende dos cadastros e revisões que já existam.
+
+`load_catalog` também aplica as associações revisadas. Para uma instalação
+já carregada, `load_catalog_photos --dry-run` mostra a prévia, e
+`load_catalog_photos` completa os dados revisados sem rede. `audit_catalog`
+mostra a cobertura; `audit_catalog --output /tmp/catalogo.csv` exporta a
+relação por restaurante. Cadastros removidos e de donos são preservados.
+Edições administrativas de informações, fotos, endereço e horários marcam
+uma revisão interna: próximas cargas atualizam a procedência sem sobrescrever
+o cadastro revisado. Sem migração nova.
+
+O coletor pode retomar uma revisão manual com cache:
+
+```bash
+python scripts/fetch_tourism_catalog.py --refresh-details catalog/marilia-tourism.json --cache-dir /tmp/turismo-cache --output /tmp/turismo-revisado.json
+```
+
+Os 152 URLs de imagens do snapshot turístico responderam como imagem na
+verificação HTTP desta revisão. As imagens usadas nas três associações foram
+conferidas em suas fontes. A licença não é presumida e os créditos permanecem
+no catálogo e na galeria.
+
+## Snapshot anterior
+
+Snapshots originais consultados em 28/11/2026. Dados reais de fontes públicas, sem contas
 demo, preços, notas ou avaliações inventados.
 
 | Arquivo | Origem | Conteúdo |

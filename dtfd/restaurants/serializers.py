@@ -246,7 +246,13 @@ class RestaurantReadSerializer(_RestaurantComputedMixin, serializers.ModelSerial
             for key in ('opening_hours', 'cuisine', 'service_notes'):
                 value = tags.get(key)
                 if isinstance(value, str) and value.strip():
-                    details[key] = value[:500]
+                    details[key] = value[:1200]
+            for key in ('branch_addresses', 'phones', 'links'):
+                values = tags.get(key)
+                if isinstance(values, list):
+                    clean = [value for value in values[:12] if isinstance(value, str)]
+                    if clean:
+                        details[key] = '\n'.join(clean)[:2000]
         return details
 
     def get_has_reviewed(self, obj) -> bool:

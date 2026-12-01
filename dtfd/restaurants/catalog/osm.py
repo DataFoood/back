@@ -11,6 +11,7 @@ from django.utils import timezone
 
 from address.models import Address
 from restaurants.models import Restaurant, RestaurantSource, RestaurantImage, Cuisine, Ambient, BusinessHour
+from .revisions import manually_reviewed, source_data
 
 
 ENDPOINT = 'https://overpass-api.de/api/interpreter'
@@ -117,7 +118,7 @@ def upsert(record, fetched_at=None):
     key = int.from_bytes(hashlib.sha256(('osm:' + external).encode()).digest()[:8], 'big', signed=True)
     with connection.cursor() as cursor:
         cursor.execute('SELECT pg_advisory_xact_lock(%s)', [key])
-    source = RestaurantSource.objects.select_related('restaurant').filter(provider='osm', external_id=external).first()
+    source = RestaurantSource.objects.select_related('restaurant').select_for_update(of=('restaurant',)).filter(provider='osm', external_id=external).first()
     tags = record['tags']
     if source and source.restaurant.deleted_at:
         return 'removed'  # reimportar não ressuscita registros removidos
@@ -129,14 +130,15 @@ def upsert(record, fetched_at=None):
         source = RestaurantSource(restaurant=restaurant, provider='osm', external_id=external)
     else:
         restaurant = source.restaurant
-    source.data = record
+    manual = manually_reviewed(restaurant)
+    source.data = source_data(restaurant, record)
     source.url = 'https://www.openstreetmap.org/' + external
     source.attribution, source.license, source.fetched_at = ATTRIBUTION, LICENSE, fetched_at or timezone.now()
     # Similaridade nominal pede revisão; nunca fundir estabelecimentos/filiais.
     source.needs_review = Restaurant.objects.filter(name__iexact=tags['name'].strip(), is_demo=False).exclude(pk=restaurant.pk).exists()
     source.save()
     # Dono tem precedência. Atualizar a fonte não sobrescreve cadastro próprio.
-    if restaurant.owner_id is None:
+    if restaurant.owner_id is None and not manual:
         restaurant.name = tags['name'].strip()[:200]
         restaurant.phone = tags.get('contact:phone', tags.get('phone', ''))[:20]
         restaurant.website = safe_website(tags.get('contact:website', tags.get('website', '')))

@@ -9,8 +9,20 @@ from django.utils import timezone
 
 from address.models import Address
 from restaurants.models import Restaurant, RestaurantSource, RestaurantImage, Cuisine, Ambient
+from .revisions import manually_reviewed, source_data
 
 HOST = 'turismo.marilia.sp.gov.br'
+
+
+def imported_summary(text):
+    """Reconhece somente os textos genéricos produzidos pelas cargas anteriores."""
+    headings = {'Restaurante', 'Lanchonete', 'Cafeteria', 'Bar', 'Pub', 'Sorveteria', 'Praça de alimentação',
+                'Churrascaria', 'Restaurantes gourmet', 'Hamburgueria', 'Cafeterias', 'Restaurantes mexicanos',
+                'Restaurantes orientais', 'Gastronomia e entretenimento', 'Restaurantes rurais', 'Pizzarias',
+                'Pastelarias', 'Gelateria e açaí'}
+    heading, separator, tail = text.partition(' em Marília')
+    return bool(separator and all(part in headings for part in heading.split(', '))
+                and re.fullmatch(r'(?:, no bairro [^.]+)?\.(?: No bairro [^.]+\.| Cozinha: [^.]+\.)?', tail))
 
 
 def identity(value):
@@ -19,8 +31,9 @@ def identity(value):
 
 def address_parts(raw):
     raw = re.sub(r'^Endere[çc]o\s*:\s*', '', raw, flags=re.I)
-    match = re.match(r'(.+?)(?:,\s*|\s+n[ºo°]\s*)(\d+\w*)\s*[-–,]?\s*(.*)', raw, re.I)
+    match = re.match(r'(.+?)(?:,\s*|\s+n[ºo°]\s*)(\d+(?:\.\d{3})*\w*)\s*[-–,]?\s*(.*)', raw, re.I)
     street, number, rest = match.groups() if match else (raw, '', '')
+    number = number.replace('.', '')
     rest = re.sub(r'\bCEP[.: ]*\s*\d{2}\.?\d{3}[-.]?\d{3}\s*[-–,]?\s*', '', rest, flags=re.I)
     neighborhood = re.split(r'[,–-]\s*Mar[íi]lia\b', rest, flags=re.I)[0].split(',')[0].strip(' -–.')[:100] if rest else ''
     if identity(neighborhood) == 'marilia':
@@ -48,7 +61,8 @@ def validate_record(record):
         raise ValueError('Fonte turística inválida.')
     if str(record.get('source_id')) != parsed.path.rsplit('/', 1)[-1]:
         raise ValueError('Identidade turística inválida.')
-    for field, length in (('name', 200), ('address_raw', 400), ('phone', 20), ('opening_hours', 300), ('service_notes', 250)):
+    for field, length in (('name', 200), ('address_raw', 400), ('phone', 20), ('opening_hours', 1200), ('service_notes', 500),
+                          ('description', 350), ('website', 200), ('menu_url', 200), ('email', 254), ('whatsapp_url', 200)):
         if not isinstance(record.get(field, ''), str) or len(record.get(field, '')) > length:
             raise ValueError('Campo turístico inválido: ' + field)
     image = urlparse(record.get('image_url', ''))
@@ -64,7 +78,7 @@ def upsert(record, fetched_at):
     from django.db import connection
     with connection.cursor() as cursor:
         cursor.execute('SELECT pg_advisory_xact_lock(%s, %s)', [3529005, int(external)])
-    source = RestaurantSource.objects.select_related('restaurant').filter(provider='marilia_tourism', external_id=external).first()
+    source = RestaurantSource.objects.select_related('restaurant').select_for_update(of=('restaurant',)).filter(provider='marilia_tourism', external_id=external).first()
     if source and source.restaurant.deleted_at:
         return 'removed'
     restaurant = source.restaurant if source else None
@@ -92,20 +106,53 @@ def upsert(record, fetched_at):
     source.attribution = 'Diretório de Turismo da Prefeitura de Marília'
     source.license = ''  # A licença das fotos não é inferida da licença do OSM.
     source.fetched_at = fetched_at
-    source.data = record
+    manual = manually_reviewed(restaurant)
+    source.data = source_data(restaurant, record)
     source.needs_review = Restaurant.objects.filter(name__iexact=restaurant.name, is_demo=False).exclude(pk=restaurant.pk).exists()
     source.save()
-    if restaurant.owner_id is None:
+    if restaurant.owner_id is None and not manual:
         categories = record.get('categories', [])
         cuisine_map = {'Churrascaria': 'Churrasco/Grelhados', 'Hamburgueria': 'Americana',
                        'Restaurantes mexicanos': 'Mexicana', 'Pizzarias': 'Pizza & Massas'}
         cuisine_names = [cuisine_map[c] for c in categories if c in cuisine_map]
-        restaurant.cuisines.add(*Cuisine.objects.filter(name__in=cuisine_names))
+        published = identity(record['name'] + ' ' + record.get('description', ''))
+        for fragment, cuisine_name in (('japones', 'Japonesa'), ('chines', 'Chinesa'), ('italian', 'Italiana'), ('brasileir', 'Brasileira')):
+            if fragment in published and cuisine_name not in cuisine_names:
+                cuisine_names.append(cuisine_name)
+        remaining = max(0, 3 - restaurant.cuisines.count())
+        restaurant.cuisines.add(*Cuisine.objects.filter(name__in=cuisine_names).exclude(pk__in=restaurant.cuisines.all())[:remaining])
         if 'Cafeterias' in categories:
             restaurant.ambients.add(*Ambient.objects.filter(name='Cafeteria'))
+        ambient_names = []
+        for fragment, ambient_name in (('ambientefamiliar', 'Familiar'), ('romantic', 'Romântico'), ('aoarlivre', 'Ao Ar Livre'), ('mesasexternas', 'Ao Ar Livre')):
+            if fragment in published and ambient_name not in ambient_names:
+                ambient_names.append(ambient_name)
+        remaining = max(0, 2 - restaurant.ambients.count())
+        restaurant.ambients.add(*Ambient.objects.filter(name__in=ambient_names).exclude(pk__in=restaurant.ambients.all())[:remaining])
         restaurant.phone = restaurant.phone or record.get('phone', '')
-        if not restaurant.description or restaurant.origin == 'tourism':
-            restaurant.description = ', '.join(categories) + ' em Marília.' + (f" No bairro {parts['neighborhood']}." if parts['neighborhood'] else '')
+        generated_description = ', '.join(categories) + ' em Marília.' + (f" No bairro {parts['neighborhood']}." if parts['neighborhood'] else '')
+        if not restaurant.description or imported_summary(restaurant.description):
+            restaurant.description = record.get('description') or generated_description
+        from .osm import safe_website
+        for field in ('website', 'menu_url'):
+            if not getattr(restaurant, field):
+                setattr(restaurant, field, safe_website(record.get(field, '')))
+        if not restaurant.email and record.get('email'):
+            from django.core.validators import validate_email
+            from django.core.exceptions import ValidationError
+            try:
+                validate_email(record['email'])
+                restaurant.email = record['email']
+            except ValidationError:
+                pass
+        if not restaurant.whatsapp_number and record.get('whatsapp_url'):
+            from urllib.parse import parse_qs
+            whatsapp = urlparse(record['whatsapp_url'])
+            if whatsapp.scheme == 'https' and whatsapp.hostname in ('wa.me', 'api.whatsapp.com'):
+                digits = whatsapp.path.strip('/') if whatsapp.hostname == 'wa.me' else parse_qs(whatsapp.query).get('phone', [''])[0]
+                digits = re.sub(r'\D', '', digits)
+                if digits.startswith('55') and 12 <= len(digits) <= 13:
+                    restaurant.whatsapp_number = digits
         notes = identity(record.get('service_notes', ''))
         if 'entrega' in notes or 'delivery' in notes:
             restaurant.has_delivery = True

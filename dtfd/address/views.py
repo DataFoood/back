@@ -1,6 +1,7 @@
 from typing import cast
 
 from django.contrib.contenttypes.models import ContentType
+from django.db import transaction
 from django.db.models import Q
 from django.utils import timezone
 from rest_framework.exceptions import PermissionDenied
@@ -46,6 +47,7 @@ class AddressListCreateView(ListCreateAPIView):
             qs = qs.filter(object_id=int(object_id))
         return qs.order_by("-is_default", "id")
 
+    @transaction.atomic
     def perform_create(self, serializer):
         content_type = serializer.validated_data["content_type"]
         object_id = serializer.validated_data["object_id"]
@@ -53,6 +55,9 @@ class AddressListCreateView(ListCreateAPIView):
         if not owns_entity(cast(User, self.request.user), entity):
             raise PermissionDenied("Você não pode criar endereço para esta entidade.")
         serializer.save()
+        if isinstance(entity, Restaurant):
+            from restaurants.catalog.revisions import mark_admin_revision
+            mark_admin_revision(self.request.user, entity)
 
 
 class AddressDetailView(RetrieveUpdateDestroyAPIView):
@@ -61,6 +66,17 @@ class AddressDetailView(RetrieveUpdateDestroyAPIView):
     permission_classes = [IsEntityOwnerOrAdmin]
     queryset = Address.objects.all()
 
+    @transaction.atomic
+    def perform_update(self, serializer):
+        instance = serializer.save()
+        if isinstance(instance.entity, Restaurant):
+            from restaurants.catalog.revisions import mark_admin_revision
+            mark_admin_revision(self.request.user, instance.entity)
+
+    @transaction.atomic
     def perform_destroy(self, instance):
         instance.deleted_at = timezone.now()
         instance.save(update_fields=["deleted_at"])
+        if isinstance(instance.entity, Restaurant):
+            from restaurants.catalog.revisions import mark_admin_revision
+            mark_admin_revision(self.request.user, instance.entity)

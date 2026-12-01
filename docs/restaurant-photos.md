@@ -1,46 +1,64 @@
 # Fotos reais no catálogo
 
-Os 41 estabelecimentos importados de Marília não têm fotos no lote OSM.
-`cover_image` é a capa e `RestaurantImage.url` alimenta a galeria. Não é
-necessário gerar embeddings, usar a IA ou hospedar os arquivos na VPS.
+## Gestão e atualização — 29/11/2026
 
-## Para a apresentação
+O admin pode entrar em **Administração → Restaurantes → Somente sem foto →
+Editar cadastro e fotos**. O editor funciona inclusive para cadastros sem dono.
+Permite acrescentar uma URL pública direta, escolher a capa e editar informações,
+endereço, horários e cardápio. A API continua exigindo dono ou administrador
+para gravar. Excluir a foto usada como capa limpa essa referência e permite
+que outra foto da galeria apareça como capa.
 
-1. Separe fotos próprias ou autorizadas de cinco a dez estabelecimentos que
-   serão usados na demonstração. Confira nome, endereço e filial. Uma foto
-   genérica da rede não comprova a unidade de Marília.
-2. Hospede os arquivos em um endereço público HTTPS. Uma opção já compatível
-   com o projeto é adicionar arquivos otimizados em
-   `front-end/public/restaurantes/`, publicar o frontend e usar URLs como
-   `https://SEU-DOMINIO/restaurantes/di-carlotta.jpg`. Esses arquivos são fotos
-   reais fornecidas por você, não imagens geradas. JPG/WebP com cerca de
-   1200 pixels de largura atende à capa; evite arquivos de vários megabytes.
-3. Abra a URL em uma aba anônima: precisa mostrar a imagem diretamente, sem
-   login. URL de página do Instagram, Google Maps ou página HTML não é imagem.
-4. No Django Admin, entre em **Restaurants → Restaurants**, pesquise o local
-   e confira seu endereço. Preencha **Cover image** com a URL da capa.
-5. Em **Restaurant images**, adicione uma URL por foto e salve. A capa
-   participa do carrossel automaticamente; não precisa repeti-la na galeria.
-6. Confira a listagem e abra “Ver recomendações” no chat. Os cards consultam
-   a galeria ao abrir. Uma conversa já salva usa as fotos atuais do restaurante.
+As fontes públicas foram revisadas em lote e três associações de imagem foram
+conferidas manualmente. Em uma base vazia, há 194 cadastros, 154 com foto e 40
+ainda sem foto confirmada. As pendências de cada estabelecimento estão em
+[`../catalog/marilia-completeness.csv`](../catalog/marilia-completeness.csv).
+Detalhes e comparação de cobertura em [`../catalog/README.md`](../catalog/README.md).
 
-Cadastros importados sem dono podem ser editados pelo admin; não é preciso
-criar contas de restaurante nem transferir a propriedade para colocar fotos.
-No painel de um dono existente, **Informações → Foto de capa (URL)** e o
-editor de fotos oferecem as mesmas funções, respeitando as permissões.
+Após o merge do PR do backend, executar na instalação já identificada:
 
-Mantenha o crédito e a autorização junto ao arquivo original; se a licença
-exigir crédito visível, publique-o na descrição do estabelecimento. Não use
-uma imagem sem identificar a fonte e as condições de uso. Fotos de clientes
-em mapas/redes sociais não se tornam reutilizáveis apenas por estarem públicas.
+```bash
+cd /home/ubuntu/backend
+git switch main
+git pull --ff-only origin main
+dc() { sudo docker compose -f docker-compose.prod.yml --env-file .env.prod "$@"; }
+```
 
-## Importação automática
+Para manter um backup atual antes da atualização dos dados:
 
-O lote atual não contém `image` ou `wikimedia_commons`. Não existe fonte de
-fotos reais para um preenchimento automático confiável desses 41 locais.
-Uma integração futura deve resolver a unidade exata por endereço/coordenadas,
-respeitar a atribuição e as condições da fonte e preservar a foto cadastrada
-pelo dono. Buscar por nome e usar a primeira imagem pode associar outro local.
+```bash
+umask 077
+mkdir -p "$HOME/datafood-backups"
+PHOTO_BACKUP="$HOME/datafood-backups/pre-catalog-$(date -u +%Y%m%dT%H%M%SZ).dump"
+dc exec -T db sh -c 'exec pg_dump -U "$POSTGRES_USER" -d "$POSTGRES_DB" -Fc' > "$PHOTO_BACKUP"
+test -s "$PHOTO_BACKUP"
+dc exec -T db pg_restore --list < "$PHOTO_BACKUP" > /dev/null
+```
 
-Reimportar o lote OSM não altera capa nem galeria. Não rode `seed_demo` para
-preencher imagens de estabelecimentos reais.
+Continuar somente após os comandos anteriores terminarem com sucesso:
+
+```bash
+dc build web worker beat
+dc up -d --no-deps --wait web worker beat
+dc exec -T web python manage.py load_catalog_photos --dry-run
+dc exec -T web python manage.py load_catalog
+dc exec -T web python manage.py audit_catalog
+dc ps
+```
+
+Não é necessário trocar o modelo, recriar banco/volumes ou reativar embeddings.
+Não usar `--replace`. O frontend deve receber seu PR correspondente pela
+Vercel; a animação de cartas não consome recursos adicionais na VPS.
+
+## URLs e hospedagem
+
+A URL precisa abrir a imagem diretamente, sem login. Uma URL de página de
+Instagram ou de Google Maps não é uma URL de imagem. Fotos próprias podem ser
+hospedadas em `front-end/public/restaurantes/` e publicadas pelo frontend,
+usando depois a URL HTTPS desse arquivo no editor. JPG/WebP com cerca de
+1200 pixels de largura atende à capa.
+
+Não é preciso cadastrar um dono nem hospedar arquivos na VPS do backend.
+O frontend consulta a galeria atual quando abre a seleção do chat; conversas
+existentes também passam a mostrar a foto cadastrada. Créditos de imagens
+importadas continuam visíveis na galeria.

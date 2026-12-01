@@ -30,3 +30,4 @@ class Command(BaseCommand):
         for record in records:
             counts[tourism.upsert(record, fetched_at)] += 1
         self.stdout.write('Turismo: ' + json.dumps(counts))
+        call_command('load_catalog_photos', stdout=self.stdout)
